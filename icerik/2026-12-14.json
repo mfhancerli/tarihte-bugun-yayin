@@ -1,0 +1,110 @@
+{
+ "tarih": "2026-12-14",
+ "ay": "Aralık",
+ "gunno": "14",
+ "onaylandi": true,
+ "facebook": true,
+ "not": "Onaylandı (hesap sahibi, 10 Aralık 2026 ~21:00): tümü; eşik altı (5) Amundsen istisna olarak tek gönderi onaylandı.",
+ "liste": [
+  [
+   "1960",
+   null,
+   "Türkiye'nin de aralarında bulunduğu 20 ülke, OECD'nin kuruluş sözleşmesini Paris'te imzaladı.",
+   {
+    "hook": "Türkiye OECD'nin kurucuları arasında",
+    "tipo_buyuk": "OECD",
+    "tipo_alt": "KURULUŞ SÖZLEŞMESİ",
+    "tipo_not": "Paris · 1960",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1960",
+   null,
+   "İstanbul Boğazı'nda Yunan bayraklı World Harmony ile Yugoslav bayraklı Peter Zoranić tankerleri çarpıştı; çıkan yangın haftalarca sürdü.",
+   {
+    "hook": "Boğaz'da tanker faciası",
+    "tipo_buyuk": "İSTANBUL BOĞAZI",
+    "tipo_alt": "TANKER FACİASI",
+    "tipo_not": "Kanlıca · 1960",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1962",
+   null,
+   "NASA'nın Mariner 2 aracı Venüs'ün yakınından geçerek başka bir gezegeni yakından başarıyla inceleyen ilk uzay aracı oldu.",
+   {
+    "hook": "Venüs'ü yakından inceleyen ilk araç",
+    "tipo_buyuk": "MARINER 2",
+    "tipo_alt": "VENÜS",
+    "tipo_not": "NASA · 1962",
+    "tema": "normal"
+   }
+  ]
+ ],
+ "gonderiler": [
+  {
+   "kod": "g1-amundsen",
+   "tema": "normal",
+   "yil": "1911",
+   "hicri": null,
+   "hook": "Güney Kutbu'na ilk ayak basanlar",
+   "short": "14 Aralık 1911'de Roald Amundsen ve dört arkadaşı, Güney Kutbu'na ulaşan ilk insanlar oldu.",
+   "tipo_buyuk": "GÜNEY KUTBU",
+   "tipo_alt": "AMUNDSEN",
+   "tipo_not": "Antarktika · 1911",
+   "kaynaklar": "Kaynaklar: Britannica (Roald Amundsen), History.com, National Geographic, Amerikan Doğa Tarihi Müzesi (AMNH)",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "Rota değişti",
+     "Asıl hedefi Kuzey Kutbu olan Norveçli kâşif Roald Amundsen, Cook ve Peary'nin oraya ulaştıklarını açıklaması üzerine rotasını Antarktika'ya çevirdi."
+    ],
+    [
+     "O AN",
+     "14 Aralık 1911",
+     "Ekim 1911'de dört arkadaşı, 52 köpek ve 4 kızakla yola çıkan Amundsen, 14 Aralık'ta Güney Kutbu'na ulaştı ve Norveç bayrağını dikti."
+    ],
+    [
+     "SONRASI",
+     "Scott'un trajedisi",
+     "Robert Falcon Scott'un ekibi kutba 17 Ocak 1912'de ulaştı; dönüş yolunda hepsi hayatını kaybetti. Amundsen'in ekibi ise üsse sağ salim döndü."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "Polheim",
+     "Amundsen kutuptaki kampına Polheim adını verdi. Ayrılmadan önce Norveç Kralı için bir mektup ve Scott'a birkaç satır not bıraktı."
+    ]
+   ],
+   "ig_metin": "14 Aralık 1911'de Norveçli kâşif Roald Amundsen ve dört arkadaşı, Güney Kutbu'na ulaşan ilk insanlar oldu.\n\nAsıl hedefi Kuzey Kutbu olan Amundsen, Cook ve Peary'nin oraya ulaştıklarını açıklaması üzerine rotasını Antarktika'ya çevirdi. Ekip Ekim 1911'de 52 köpek ve 4 kızakla yola çıktı ve kutba vardığında Norveç bayrağını dikti; kamplarına Polheim adını verdi.\n\nİngiliz Robert Falcon Scott ve ekibi kutba 17 Ocak 1912'de, Amundsen'den bir ay sonra ulaştı; dönüş yolunda hepsi hayatını kaybetti. Amundsen ise ekibiyle birlikte Ocak 1912'nin sonunda üslerine sağ salim döndü.",
+   "fb_metin": "Tarihte bugün, 14 Aralık 1911.\n\n14 Aralık 1911'de Norveçli kâşif Roald Amundsen ve dört arkadaşı, Güney Kutbu'na ulaşan ilk insanlar oldu.\n\nAsıl hedefi Kuzey Kutbu olan Amundsen, Cook ve Peary'nin oraya ulaştıklarını açıklaması üzerine rotasını Antarktika'ya çevirdi. Ekip Ekim 1911'de 52 köpek ve 4 kızakla yola çıktı ve kutba vardığında Norveç bayrağını dikti; kamplarına Polheim adını verdi.\n\nİngiliz Robert Falcon Scott ve ekibi kutba 17 Ocak 1912'de, Amundsen'den bir ay sonra ulaştı; dönüş yolunda hepsi hayatını kaybetti. Amundsen ise ekibiyle birlikte Ocak 1912'nin sonunda üslerine sağ salim döndü.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#keşifler",
+    "#güneykutbu",
+    "#amundsen",
+    "#antarktika"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#GüneyKutbu",
+    "#Amundsen"
+   ],
+   "soru": "Kutup kâşiflerinden en çok kimin hikâyesini merak ediyorsunuz? Yorumlarda paylaşın."
+  }
+ ],
+ "diger": [
+  [
+   "1939",
+   null,
+   "Sovyetler Birliği, Finlandiya'ya saldırısı nedeniyle Milletler Cemiyeti'nden çıkarıldı."
+  ],
+  [
+   "1799",
+   null,
+   "ABD'nin ilk başkanı George Washington öldü."
+  ]
+ ],
+ "diger_kaynaklar": "Britannica (On This Day), History.com"
+}

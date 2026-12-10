@@ -1,0 +1,110 @@
+{
+ "tarih": "2026-12-15",
+ "ay": "Aralık",
+ "gunno": "15",
+ "onaylandi": true,
+ "facebook": true,
+ "not": "Onaylandı (hesap sahibi, 10 Aralık 2026 ~21:00): tümü; eşik altı (4) Venera 7 istisna olarak tek gönderi onaylandı.",
+ "liste": [
+  [
+   "1791",
+   null,
+   "ABD Anayasası'na eklenen ilk on değişiklik olan Haklar Bildirgesi yürürlüğe girdi.",
+   {
+    "hook": "ABD Haklar Bildirgesi yürürlükte",
+    "tipo_buyuk": "HAKLAR BİLDİRGESİ",
+    "tipo_alt": "ABD ANAYASASI",
+    "tipo_not": "1791",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1859",
+   null,
+   "Esperanto dilini yaratan L. L. Zamenhof, bugünkü Polonya'daki Białystok'ta doğdu.",
+   {
+    "hook": "Esperanto'nun yaratıcısı doğdu",
+    "tipo_buyuk": "ZAMENHOF",
+    "tipo_alt": "ESPERANTO",
+    "tipo_not": "Białystok · 1859",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1939",
+   null,
+   "Rüzgâr Gibi Geçti filminin ilk gösterimi ABD'nin Atlanta kentinde yapıldı.",
+   {
+    "hook": "Rüzgâr Gibi Geçti'nin prömiyeri",
+    "tipo_buyuk": "RÜZGÂR GİBİ GEÇTİ",
+    "tipo_alt": "PRÖMİYER",
+    "tipo_not": "Atlanta · 1939",
+    "tema": "normal"
+   }
+  ]
+ ],
+ "gonderiler": [
+  {
+   "kod": "g1-venera7",
+   "tema": "normal",
+   "yil": "1970",
+   "hicri": null,
+   "hook": "Başka bir gezegene ilk iniş",
+   "short": "15 Aralık 1970'te Venera 7 Venüs'e indi ve başka bir gezegene yumuşak iniş yapan ilk uzay aracı oldu.",
+   "tipo_buyuk": "VENERA 7",
+   "tipo_alt": "VENÜS'E İNİŞ",
+   "tipo_not": "15 Aralık 1970",
+   "kaynaklar": "Kaynaklar: NASA NSSDC (Venera 7), Science Museum Londra, Astronomy Magazine, Space.com",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "Venüs'e yolculuk",
+     "Sovyetler Birliği'nin Venera 7 aracı 17 Ağustos 1970'te fırlatıldı. Hedefi, Venüs'ün atmosferinden geçip yüzeye sağlam inmekti."
+    ],
+    [
+     "O AN",
+     "15 Aralık 1970",
+     "Paraşütü alçalırken arızalanmasına rağmen Venera 7 yüzeye sağlam ulaştı ve başka bir gezegene yumuşak iniş yapan ilk uzay aracı oldu."
+    ],
+    [
+     "SONRASI",
+     "23 dakikalık sinyal",
+     "İnişten sonra yüzeyden yaklaşık 23 dakika zayıf sinyal gönderdi. Böylece başka bir gezegenin yüzeyinden veri ileten ilk araç oldu."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "İlk fotoğraflar",
+     "Program sonraki yıllarda da sürdü: Venera 9, Ekim 1975'te başka bir gezegenin yüzeyinden çekilen ilk fotoğrafları gönderdi."
+    ]
+   ],
+   "ig_metin": "15 Aralık 1970'te Sovyetler Birliği'nin Venera 7 aracı Venüs'e indi ve başka bir gezegene yumuşak iniş yapan ilk uzay aracı oldu.\n\n17 Ağustos 1970'te fırlatılan araç Venüs'ün yoğun atmosferine daldı; paraşütü alçalma sırasında arızalansa da yüzeye sağlam ulaştı. İnişten sonra yüzeyden yaklaşık 23 dakika boyunca zayıf sinyaller gönderdi; böylece başka bir gezegenin yüzeyinden veri ileten ilk araç oldu.\n\nVenera programı sonraki yıllarda da ilkler yaşattı: Venera 9, Ekim 1975'te başka bir gezegenin yüzeyinden çekilen ilk fotoğrafları Dünya'ya gönderdi.",
+   "fb_metin": "Tarihte bugün, 15 Aralık 1970.\n\n15 Aralık 1970'te Sovyetler Birliği'nin Venera 7 aracı Venüs'e indi ve başka bir gezegene yumuşak iniş yapan ilk uzay aracı oldu.\n\n17 Ağustos 1970'te fırlatılan araç Venüs'ün yoğun atmosferine daldı; paraşütü alçalma sırasında arızalansa da yüzeye sağlam ulaştı. İnişten sonra yüzeyden yaklaşık 23 dakika boyunca zayıf sinyaller gönderdi; böylece başka bir gezegenin yüzeyinden veri ileten ilk araç oldu.\n\nVenera programı sonraki yıllarda da ilkler yaşattı: Venera 9, Ekim 1975'te başka bir gezegenin yüzeyinden çekilen ilk fotoğrafları Dünya'ya gönderdi.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#bilimtarihi",
+    "#venüs",
+    "#uzaykeşfi",
+    "#venera7"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#Venüs",
+    "#UzayKeşfi"
+   ],
+   "soru": "Uzay keşiflerinden en çok hangisini merak ediyorsunuz? Yorumlarda paylaşın."
+  }
+ ],
+ "diger": [
+  [
+   "1832",
+   null,
+   "Eyfel Kulesi'nin yapımcısı Fransız mühendis Gustave Eiffel doğdu."
+  ],
+  [
+   "1966",
+   null,
+   "Çizgi film yapımcısı Walt Disney, Kaliforniya'nın Burbank kentinde öldü."
+  ]
+ ],
+ "diger_kaynaklar": "Britannica (On This Day)"
+}

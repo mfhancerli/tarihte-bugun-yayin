@@ -1,0 +1,110 @@
+{
+ "tarih": "2026-12-16",
+ "ay": "Aralık",
+ "gunno": "16",
+ "onaylandi": true,
+ "facebook": true,
+ "not": "Onaylandı (hesap sahibi, 10 Aralık 2026 ~21:00): tümü.",
+ "liste": [
+  [
+   "1925",
+   null,
+   "Milletler Cemiyeti Konseyi, Musul meselesinde Brüksel hattını Türkiye-Irak sınırı olarak kabul eden kararı aldı.",
+   {
+    "hook": "Musul kararı",
+    "tipo_buyuk": "MUSUL",
+    "tipo_alt": "MİLLETLER CEMİYETİ",
+    "tipo_not": "Cenevre · 1925",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1971",
+   null,
+   "Pakistan ordusu Dakka'da teslim oldu; bu gün Bangladeş'te Zafer Günü olarak anılıyor.",
+   {
+    "hook": "Dakka'da teslim ve Bangladeş",
+    "tipo_buyuk": "BANGLADEŞ",
+    "tipo_alt": "ZAFER GÜNÜ",
+    "tipo_not": "Dakka · 1971",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1773",
+   null,
+   "Boston'da İngiliz çay vergisini protesto eden koloniciler, limandaki gemilerdeki çay sandıklarını denize döktü.",
+   {
+    "hook": "Boston Çay Partisi",
+    "tipo_buyuk": "BOSTON",
+    "tipo_alt": "ÇAY PARTİSİ",
+    "tipo_not": "1773",
+    "tema": "normal"
+   }
+  ]
+ ],
+ "gonderiler": [
+  {
+   "kod": "g1-kazakistan",
+   "tema": "normal",
+   "yil": "1991",
+   "hicri": null,
+   "hook": "Kazakistan bağımsız: Türkiye ilk tanıyan ülke",
+   "short": "16 Aralık 1991'de Kazakistan bağımsızlığını ilan etti; Türkiye onu aynı gün tanıyan ilk ülke oldu.",
+   "tipo_buyuk": "KAZAKİSTAN",
+   "tipo_alt": "BAĞIMSIZLIK",
+   "tipo_not": "16 Aralık 1991",
+   "kaynaklar": "Kaynaklar: TRT Haber / Anadolu Ajansı, DergiPark (Kazakistan'ın bağımsızlığının tanınma süreci), T.C. Dışişleri Bakanlığı",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "Jeltoksan",
+     "16 Aralık 1986'da Kazakistan Komünist Partisi'nin Kazak asıllı lideri Kunayev görevden alındı, yerine Rus kökenli Kolbin geldi; ertesi gün Almatı'da gösteriler başladı."
+    ],
+    [
+     "O AN",
+     "16 Aralık 1991",
+     "Sovyetler Birliği'nin dağılma sürecinde Kazakistan Yüksek Konseyi bağımsızlık kanununu kabul etti ve Kazakistan bağımsızlığını ilan etti."
+    ],
+    [
+     "SONRASI",
+     "Türkiye ilk tanıyan",
+     "Türkiye, Kazakistan'ın bağımsızlığını aynı gün tanıyan ilk ülke oldu. İki ülke arasında diplomatik ilişkiler 2 Mart 1992'de kuruldu."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "Bağımsızlık Günü",
+     "16 Aralık bugün Kazakistan'da resmî tatil olan Bağımsızlık Günü olarak törenlerle kutlanıyor."
+    ]
+   ],
+   "ig_metin": "16 Aralık 1991'de Kazakistan bağımsızlığını ilan etti ve Türkiye, Kazakistan'ın bağımsızlığını aynı gün tanıyan ilk ülke oldu.\n\nSovyetler Birliği'nin dağılma sürecinde Kazakistan Yüksek Konseyi, ülkenin bağımsızlığına ilişkin kanunu 16 Aralık'ta kabul etti. Tarih, Kazaklar için ayrıca anlamlıydı: 16 Aralık 1986'da Kunayev'in görevden alınması, ertesi gün Almatı'da başlayan ve Jeltoksan olarak anılan gösterilere yol açmıştı.\n\nTürkiye ile Kazakistan arasında diplomatik ilişkiler 2 Mart 1992'de kuruldu. 16 Aralık bugün Kazakistan'da resmî tatil olan Bağımsızlık Günü olarak kutlanıyor.",
+   "fb_metin": "Tarihte bugün, 16 Aralık 1991.\n\n16 Aralık 1991'de Kazakistan bağımsızlığını ilan etti ve Türkiye, Kazakistan'ın bağımsızlığını aynı gün tanıyan ilk ülke oldu.\n\nSovyetler Birliği'nin dağılma sürecinde Kazakistan Yüksek Konseyi, ülkenin bağımsızlığına ilişkin kanunu 16 Aralık'ta kabul etti. Tarih, Kazaklar için ayrıca anlamlıydı: 16 Aralık 1986'da Kunayev'in görevden alınması, ertesi gün Almatı'da başlayan ve Jeltoksan olarak anılan gösterilere yol açmıştı.\n\nTürkiye ile Kazakistan arasında diplomatik ilişkiler 2 Mart 1992'de kuruldu. 16 Aralık bugün Kazakistan'da resmî tatil olan Bağımsızlık Günü olarak kutlanıyor.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#türkdünyası",
+    "#kazakistan",
+    "#bağımsızlıkgünü",
+    "#16aralık"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#Kazakistan",
+    "#TürkDünyası"
+   ],
+   "soru": "Kazakistan'ı ziyaret ettiniz mi? Yorumlarda paylaşın."
+  }
+ ],
+ "diger": [
+  [
+   "1965",
+   null,
+   "NASA, Güneş rüzgârını ve gezegenlerarası ortamı incelemek için Pioneer 6 sondasını fırlattı."
+  ],
+  [
+   "1653",
+   null,
+   "Oliver Cromwell, İngiltere'de Lord Protector unvanıyla yönetimi üstlendi."
+  ]
+ ],
+ "diger_kaynaklar": "NASA, Britannica"
+}
