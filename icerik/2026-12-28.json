@@ -1,0 +1,110 @@
+{
+ "tarih": "2026-12-28",
+ "ay": "Aralık",
+ "gunno": "28",
+ "onaylandi": true,
+ "facebook": true,
+ "not": "Onaylandı (hesap sahibi, 10 Aralık 2026 gece): tümü; eşik altı (6) Ahmed Midhat Efendi istisna olarak tek gönderi onaylandı.",
+ "liste": [
+  [
+   "1895",
+   null,
+   "Lumière kardeşler, Paris'teki Grand Café'de ücretli ve halka açık ilk film gösterimlerinden birini yaptı.",
+   {
+    "hook": "Sinemanın ilk ücretli gösterimi",
+    "tipo_buyuk": "LUMIÈRE",
+    "tipo_alt": "İLK GÖSTERİM",
+    "tipo_not": "Paris · 1895",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1908",
+   null,
+   "İtalya'nın Messina ve Reggio Calabria kentlerini yıkan deprem ve ardından gelen tsunamide on binlerce kişi hayatını kaybetti.",
+   {
+    "hook": "Messina depremi",
+    "tipo_buyuk": "MESSINA",
+    "tipo_alt": "DEPREM",
+    "tipo_not": "İtalya · 1908",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1612",
+   null,
+   "Galileo Galilei, Neptün'ü gözlemledi ancak onu bir yıldız olarak kaydetti.",
+   {
+    "hook": "Galileo Neptün'ü gördü",
+    "tipo_buyuk": "GALİLEO",
+    "tipo_alt": "NEPTÜN",
+    "tipo_not": "1612",
+    "tema": "normal"
+   }
+  ]
+ ],
+ "gonderiler": [
+  {
+   "kod": "g1-ahmedmidhat",
+   "tema": "normal",
+   "yil": "1912",
+   "hicri": "1331",
+   "hook": "Ahmed Midhat Efendi vefat etti",
+   "short": "28 Aralık 1912'de Tercüman-ı Hakikat'in kurucusu Ahmed Midhat Efendi İstanbul'da vefat etti.",
+   "tipo_buyuk": "AHMED MİDHAT",
+   "tipo_alt": "YAZAR VE GAZETECİ",
+   "tipo_not": "1844-1912",
+   "kaynaklar": "Kaynaklar: TDV İslâm Ansiklopedisi (Ahmed Midhat Efendi; Tercümân-ı Hakîkat), Kültür ve Turizm Bakanlığı (Ahmet Midhat Efendi)",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "Bağdat'ta ilk kitaplar",
+     "1844'te İstanbul'da doğdu. Midhat Paşa'nın yanında gittiği Bağdat'ta ez-Zevrâ gazetesinin müdürlüğünü yaptı; ilk kitapları Hâce-i Evvel ve Kıssadan Hisse'yi burada yazdı."
+    ],
+    [
+     "O AN",
+     "Dârüşşafaka'da",
+     "Ahmed Midhat Efendi, 28 Aralık 1912'de fahrî olarak hizmet ettiği Dârüşşafaka'da vefat etti."
+    ],
+    [
+     "SONRASI",
+     "Tercüman-ı Hakikat",
+     "İlk sayısı 27 Haziran 1878'de çıkan Tercüman-ı Hakikat, onun ölümünden sonra da yayımlandı; tespit edilebilen son sayısı 12 Ocak 1924 tarihli."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "\"Yazı makinesi\"",
+     "Çok sayıda telif, tefrika ve çeviriyle gazetesini besleyen Ahmed Midhat'a çevresi \"yazı makinesi\" lakabını yakıştırmıştı."
+    ]
+   ],
+   "ig_metin": "28 Aralık 1912'de yazar ve gazeteci Ahmed Midhat Efendi İstanbul'da vefat etti.\n\n1844'te İstanbul'da doğan Ahmed Midhat, Midhat Paşa'nın yanında gittiği Bağdat'ta ez-Zevrâ gazetesinin müdürlüğünü yaptı ve ilk kitapları olan Hâce-i Evvel ile Kıssadan Hisse'yi burada yazdı. İstanbul'a döndükten sonra gazetecilik, romancılık ve yayıncılıkla uğraştı.\n\nİlk sayısı 27 Haziran 1878'de çıkan Tercüman-ı Hakikat, kurucusunun ölümünden sonra da yayımlanmaya devam etti. Çok sayıda roman, hikâye ve çeviri kaleme alan Ahmed Midhat'a çevresi \"yazı makinesi\" lakabını yakıştırmıştı. Son yıllarında fahrî olarak hizmet ettiği Dârüşşafaka'da hayata gözlerini yumdu.",
+   "fb_metin": "Tarihte bugün, 28 Aralık 1912.\n\n28 Aralık 1912'de yazar ve gazeteci Ahmed Midhat Efendi İstanbul'da vefat etti.\n\n1844'te İstanbul'da doğan Ahmed Midhat, Midhat Paşa'nın yanında gittiği Bağdat'ta ez-Zevrâ gazetesinin müdürlüğünü yaptı ve ilk kitapları olan Hâce-i Evvel ile Kıssadan Hisse'yi burada yazdı. İstanbul'a döndükten sonra gazetecilik, romancılık ve yayıncılıkla uğraştı.\n\nİlk sayısı 27 Haziran 1878'de çıkan Tercüman-ı Hakikat, kurucusunun ölümünden sonra da yayımlanmaya devam etti. Çok sayıda roman, hikâye ve çeviri kaleme alan Ahmed Midhat'a çevresi \"yazı makinesi\" lakabını yakıştırmıştı. Son yıllarında fahrî olarak hizmet ettiği Dârüşşafaka'da hayata gözlerini yumdu.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#türkedebiyatı",
+    "#ahmedmidhat",
+    "#basıntarihi",
+    "#28aralık"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#AhmedMidhat",
+    "#BasınTarihi"
+   ],
+   "soru": "Ahmed Midhat Efendi'nin bir romanını okudunuz mu? Yorumlarda paylaşın."
+  }
+ ],
+ "diger": [
+  [
+   "1856",
+   null,
+   "ABD'nin 28. başkanı Woodrow Wilson doğdu."
+  ],
+  [
+   "1897",
+   null,
+   "Edmond Rostand'ın Cyrano de Bergerac adlı oyunu Paris'te ilk kez sahnelendi."
+  ]
+ ],
+ "diger_kaynaklar": "Britannica (On This Day), History.com"
+}

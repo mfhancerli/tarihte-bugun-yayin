@@ -1,0 +1,158 @@
+{
+ "tarih": "2026-12-30",
+ "ay": "Aralık",
+ "gunno": "30",
+ "onaylandi": true,
+ "facebook": true,
+ "not": "Onaylandı (hesap sahibi, 10 Aralık 2026 gece): tümü.",
+ "liste": [
+  [
+   "1898",
+   "1316",
+   "Gülhane Tatbikat Mektebi ve Seririyatı Hastanesi, Dr. Robert Rieder ve Dr. Georg Deycke öncülüğünde İstanbul'da açıldı.",
+   {
+    "hook": "Gülhane açıldı",
+    "tipo_buyuk": "GÜLHANE",
+    "tipo_alt": "TIP OKULU",
+    "tipo_not": "İstanbul · 1898",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1922",
+   null,
+   "Sovyet Sosyalist Cumhuriyetler Birliği'nin kuruluşu Moskova'da ilan edildi.",
+   {
+    "hook": "Sovyetler Birliği kuruldu",
+    "tipo_buyuk": "SSCB",
+    "tipo_alt": "KURULUŞ",
+    "tipo_not": "Moskova · 1922",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1865",
+   null,
+   "Orman Kitabı'nın yazarı Rudyard Kipling, Hindistan'ın Bombay kentinde doğdu.",
+   {
+    "hook": "Rudyard Kipling doğdu",
+    "tipo_buyuk": "KIPLING",
+    "tipo_alt": "DOĞUM",
+    "tipo_not": "Bombay · 1865",
+    "tema": "normal"
+   }
+  ]
+ ],
+ "gonderiler": [
+  {
+   "kod": "g1-osmanhamdi",
+   "tema": "normal",
+   "yil": "1842",
+   "hicri": "1258",
+   "hook": "Osman Hamdi Bey doğdu",
+   "short": "30 Aralık 1842'de ressam, arkeolog ve müzeci Osman Hamdi Bey İstanbul'da doğdu.",
+   "tipo_buyuk": "OSMAN HAMDİ",
+   "tipo_alt": "RESSAM · MÜZECİ",
+   "tipo_not": "1842-1910",
+   "kaynaklar": "Kaynaklar: TDV İslâm Ansiklopedisi (Osman Hamdi Bey), Britannica (Osman Hamdi Bey), İstanbul Arkeoloji Müzeleri",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "Paris'te resim",
+     "Sadrazam İbrâhim Edhem Paşa'nın oğludur. 1857'de hukuk okumak için Paris'e gönderildi; orada resim derslerine de katıldı ve resim zamanla asıl ilgi alanı oldu."
+    ],
+    [
+     "O AN",
+     "Müze-i Hümayun",
+     "1881'de Müze-i Hümayun'un müdürlüğüne getirildi. Bugünkü İstanbul Arkeoloji Müzeleri'nin temelini oluşturan müzeyi 1910'a kadar yönetti."
+    ],
+    [
+     "SONRASI",
+     "İskender lahdi",
+     "1883'te eğitime başlayan Sanayi-i Nefise Mektebi'ni yönetti. 1887'de Sayda'da başlattığı kazıda İskender ve Ağlayan Kızlar lahitleri gün ışığına çıkarıldı."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "Eserleri koruyan nizamname",
+     "Döneminde 1884'te çıkarılan Âsâr-ı Atîka Nizamnâmesi, eski eserleri devlet malı saydı ve yurt dışına çıkarılmalarını yasakladı."
+    ]
+   ],
+   "ig_metin": "30 Aralık 1842'de ressam, arkeolog ve müzeci Osman Hamdi Bey İstanbul'da doğdu.\n\nSadrazam İbrâhim Edhem Paşa'nın oğlu olan Osman Hamdi, 1857'de hukuk okumak için Paris'e gönderildi; orada resim derslerine de katıldı. 1881'de Müze-i Hümayun'un müdürlüğüne getirildi ve bugünkü İstanbul Arkeoloji Müzeleri'nin temelini oluşturan müzeyi 1910'a kadar yönetti. 1883'te eğitime başlayan Sanayi-i Nefise Mektebi'nin de müdürlüğünü yaptı.\n\n1887'de Sayda'da başlattığı kazıda İskender ve Ağlayan Kızlar lahitleri gün ışığına çıkarıldı. Döneminde, 1884'te çıkarılan Âsâr-ı Atîka Nizamnâmesi eski eserleri devlet malı saydı. Kaplumbağa Terbiyecisi, en tanınmış tablolarından biri.",
+   "fb_metin": "Tarihte bugün, 30 Aralık 1842.\n\n30 Aralık 1842'de ressam, arkeolog ve müzeci Osman Hamdi Bey İstanbul'da doğdu.\n\nSadrazam İbrâhim Edhem Paşa'nın oğlu olan Osman Hamdi, 1857'de hukuk okumak için Paris'e gönderildi; orada resim derslerine de katıldı. 1881'de Müze-i Hümayun'un müdürlüğüne getirildi ve bugünkü İstanbul Arkeoloji Müzeleri'nin temelini oluşturan müzeyi 1910'a kadar yönetti. 1883'te eğitime başlayan Sanayi-i Nefise Mektebi'nin de müdürlüğünü yaptı.\n\n1887'de Sayda'da başlattığı kazıda İskender ve Ağlayan Kızlar lahitleri gün ışığına çıkarıldı. Döneminde, 1884'te çıkarılan Âsâr-ı Atîka Nizamnâmesi eski eserleri devlet malı saydı. Kaplumbağa Terbiyecisi, en tanınmış tablolarından biri.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#osmanlıtarihi",
+    "#osmanhamdibey",
+    "#sanattarihi",
+    "#30aralık"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#OsmanHamdiBey",
+    "#SanatTarihi"
+   ],
+   "soru": "Osman Hamdi Bey'in en sevdiğiniz tablosu hangisi? Yorumlarda paylaşın."
+  },
+  {
+   "kod": "g2-muslumanbirligi",
+   "tema": "normal",
+   "yil": "1906",
+   "hicri": null,
+   "hook": "Hindistan Müslümanları Birliği kuruldu",
+   "short": "30 Aralık 1906'da Dakka'da Hindistan Müslümanları Birliği kuruldu; bugün kuruluşunun 120. yılı.",
+   "tipo_buyuk": "MÜSLÜMAN BİRLİĞİ",
+   "tipo_alt": "DAKKA",
+   "tipo_not": "30 Aralık 1906",
+   "kaynaklar": "Kaynaklar: TDV İslâm Ansiklopedisi (Hindistan Müslümanları Birliği), Banglapedia (Muslim League), Encyclopedia.com (All-India Muslim League), Ankara Üniversitesi",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "Şimla heyeti",
+     "Ekim 1906'da Müslüman önderlerden oluşan bir heyet, Şimla'da Hindistan Genel Valisi Lord Minto ile görüşerek Müslümanlar için ayrı seçim hakkı talep etti."
+    ],
+    [
+     "O AN",
+     "Dakka toplantısı",
+     "30 Aralık 1906'da Müslüman Eğitim Konferansı için Dakka'da toplanan önderler, Hindistan Müslümanları Birliği'nin kurulduğunu ilan etti. Ağa Han kısa süre sonra Birliğin başkanı oldu."
+    ],
+    [
+     "SONRASI",
+     "Lahor'dan Pakistan'a",
+     "Birlik, Mart 1940'taki Lahor toplantısında Müslümanlar için ayrı devlet talebini kabul etti. 14 Ağustos 1947'de kurulan Pakistan'ın yönetimi Birliğe devredildi."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "Bugünkü Bangladeş'te",
+     "Birliğin kurulduğu Dakka, bugün Bangladeş'in başkenti. Birliğin ilk kongresi Aralık 1907'de Karaçi'de toplandı ve tüzüğü orada kabul edildi."
+    ]
+   ],
+   "ig_metin": "30 Aralık 1906'da Hindistan Müslümanları Birliği, bugün Bangladeş'in başkenti olan Dakka'da kuruldu. Bugün kuruluşunun 120. yıl dönümü.\n\nMüslüman Eğitim Konferansı için Dakka'da toplanan önderler, Hindistan Müslümanlarının siyasi haklarını korumak ve geliştirmek amacıyla bir birlik kurulduğunu ilan etti; Ağa Han kısa süre sonra Birliğin başkanlığına getirildi. Birliğin ilk kongresi Aralık 1907'de Karaçi'de toplandı.\n\nMuhammed Ali Cinnah'ın önderliğinde güçlenen Birlik, Mart 1940'ta Lahor'da Müslümanlar için ayrı devlet talebini kabul etti. 14 Ağustos 1947'de Pakistan kuruldu ve yönetim Birliğe devredildi.",
+   "fb_metin": "Tarihte bugün, 30 Aralık 1906.\n\n30 Aralık 1906'da Hindistan Müslümanları Birliği, bugün Bangladeş'in başkenti olan Dakka'da kuruldu. Bugün kuruluşunun 120. yıl dönümü.\n\nMüslüman Eğitim Konferansı için Dakka'da toplanan önderler, Hindistan Müslümanlarının siyasi haklarını korumak ve geliştirmek amacıyla bir birlik kurulduğunu ilan etti; Ağa Han kısa süre sonra Birliğin başkanlığına getirildi. Birliğin ilk kongresi Aralık 1907'de Karaçi'de toplandı.\n\nMuhammed Ali Cinnah'ın önderliğinde güçlenen Birlik, Mart 1940'ta Lahor'da Müslümanlar için ayrı devlet talebini kabul etti. 14 Ağustos 1947'de Pakistan kuruldu ve yönetim Birliğe devredildi.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#islamdünyası",
+    "#pakistan",
+    "#bangladeş",
+    "#30aralık"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#İslamDünyası",
+    "#Pakistan"
+   ]
+  }
+ ],
+ "diger": [
+  [
+   "1947",
+   null,
+   "Romanya Kralı I. Mihail tahttan çekilmeye zorlandı ve ülkede cumhuriyet ilan edildi."
+  ],
+  [
+   "1936",
+   null,
+   "ABD'nin Flint kentinde General Motors işçileri oturma grevine başladı."
+  ]
+ ],
+ "diger_kaynaklar": "Britannica (On This Day)"
+}

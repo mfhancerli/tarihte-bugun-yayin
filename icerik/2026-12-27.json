@@ -1,0 +1,158 @@
+{
+ "tarih": "2026-12-27",
+ "ay": "Aralık",
+ "gunno": "27",
+ "onaylandi": true,
+ "facebook": true,
+ "not": "Onaylandı (hesap sahibi, 10 Aralık 2026 gece): tümü.",
+ "liste": [
+  [
+   "1939",
+   null,
+   "Erzincan'da gece saatlerinde meydana gelen büyük depremde yaklaşık 33 bin kişi hayatını kaybetti.",
+   {
+    "hook": "Erzincan depremi",
+    "tipo_buyuk": "ERZİNCAN",
+    "tipo_alt": "DEPREM",
+    "tipo_not": "Erzincan · 1939",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1945",
+   null,
+   "Bretton Woods anlaşmalarının yürürlüğe girmesiyle Uluslararası Para Fonu ve Dünya Bankası resmen kuruldu.",
+   {
+    "hook": "IMF ve Dünya Bankası kuruldu",
+    "tipo_buyuk": "IMF · DÜNYA BANKASI",
+    "tipo_alt": "KURULUŞ",
+    "tipo_not": "Washington · 1945",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1822",
+   null,
+   "Mikrobiyolojinin kurucularından Fransız kimyager Louis Pasteur doğdu.",
+   {
+    "hook": "Louis Pasteur doğdu",
+    "tipo_buyuk": "LOUIS PASTEUR",
+    "tipo_alt": "DOĞUM",
+    "tipo_not": "Dole · 1822",
+    "tema": "normal"
+   }
+  ]
+ ],
+ "gonderiler": [
+  {
+   "kod": "g1-akif",
+   "tema": "normal",
+   "yil": "1936",
+   "hicri": null,
+   "hook": "Mehmed Âkif Ersoy vefat etti",
+   "short": "27 Aralık 1936'da İstiklal Marşı'nın şairi Mehmed Âkif Ersoy İstanbul'da vefat etti; bugün 90. yılı.",
+   "tipo_buyuk": "MEHMED ÂKİF",
+   "tipo_alt": "İSTİKLAL ŞAİRİ",
+   "tipo_not": "1873-1936",
+   "kaynaklar": "Kaynaklar: TDV İslâm Ansiklopedisi (Mehmed Âkif Ersoy; İstiklâl Marşı; Safahat), MEB (Mehmet Akif Ersoy: Son Günleri), Kültür ve Turizm Bakanlığı (Mehmet Akif Ersoy Hatıra Evi), NTV",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "Fatih'ten Meclis'e",
+     "Aralık 1873'te İstanbul Fatih'te doğdu. Burdur mebusu olarak I. TBMM'de yer aldı; İstiklal Marşı 1921'de Meclis tarafından millî marş olarak kabul edildi."
+    ],
+    [
+     "O AN",
+     "Mısır Apartmanı",
+     "1925'ten itibaren Mısır'da yaşayan Âkif, hastalığı ilerleyince 1936 yazında İstanbul'a döndü. 27 Aralık 1936 akşamı Beyoğlu'ndaki Mısır Apartmanı'nda vefat etti."
+    ],
+    [
+     "SONRASI",
+     "Edirnekapı'da",
+     "Kabri Edirnekapı Şehitliği'nde bulunuyor. Vefat ettiği daire bugün Kültür ve Turizm Bakanlığı'nın hatıra evi olarak ziyarete açık."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "Safahat'ta olmayan şiir",
+     "Şiirlerini yedi kitaptan oluşan Safahat'ta toplayan Âkif, İstiklal Marşı'nı bu külliyata almadı."
+    ]
+   ],
+   "ig_metin": "27 Aralık 1936'da İstiklal Marşı'nın şairi Mehmed Âkif Ersoy, İstanbul'da vefat etti. Bugün vefatının 90. yıl dönümü.\n\nAralık 1873'te İstanbul Fatih'te doğan Âkif, Millî Mücadele yıllarında Burdur mebusu olarak I. TBMM'de yer aldı. Yazdığı İstiklal Marşı 1921'de Meclis tarafından millî marş olarak kabul edildi. Şiirlerini yedi kitaptan oluşan Safahat'ta topladı.\n\n1925'ten itibaren Mısır'da yaşayan ve Kahire'de Türkçe dersleri veren Âkif, hastalığı ilerleyince 1936 yazında İstanbul'a döndü. 27 Aralık akşamı Beyoğlu'ndaki Mısır Apartmanı'nda vefat etti; kabri Edirnekapı Şehitliği'ndedir.",
+   "fb_metin": "Tarihte bugün, 27 Aralık 1936.\n\n27 Aralık 1936'da İstiklal Marşı'nın şairi Mehmed Âkif Ersoy, İstanbul'da vefat etti. Bugün vefatının 90. yıl dönümü.\n\nAralık 1873'te İstanbul Fatih'te doğan Âkif, Millî Mücadele yıllarında Burdur mebusu olarak I. TBMM'de yer aldı. Yazdığı İstiklal Marşı 1921'de Meclis tarafından millî marş olarak kabul edildi. Şiirlerini yedi kitaptan oluşan Safahat'ta topladı.\n\n1925'ten itibaren Mısır'da yaşayan ve Kahire'de Türkçe dersleri veren Âkif, hastalığı ilerleyince 1936 yazında İstanbul'a döndü. 27 Aralık akşamı Beyoğlu'ndaki Mısır Apartmanı'nda vefat etti; kabri Edirnekapı Şehitliği'ndedir.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#türkedebiyatı",
+    "#mehmetakifersoy",
+    "#istiklalmarşı",
+    "#27aralık"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#MehmetAkifErsoy",
+    "#İstiklalMarşı"
+   ],
+   "soru": "Safahat'tan en sevdiğiniz şiir hangisi? Yorumlarda paylaşın."
+  },
+  {
+   "kod": "g2-ankara",
+   "tema": "normal",
+   "yil": "1919",
+   "hicri": null,
+   "hook": "Mustafa Kemal Ankara'ya geldi",
+   "short": "27 Aralık 1919'da Mustafa Kemal Paşa ve Heyet-i Temsiliye üyeleri Ankara'ya geldi.",
+   "tipo_buyuk": "ANKARA",
+   "tipo_alt": "HEYET-İ TEMSİLİYE",
+   "tipo_not": "27 Aralık 1919",
+   "kaynaklar": "Kaynaklar: TBMM, TÜBA (Millî Mücadele'nin Yerel Tarihi: Ankara), Ankara Üniversitesi (Ziraat Mektebi ve Heyet-i Temsiliye), Cumhurbaşkanlığı Devlet Arşivleri (Habertürk aracılığıyla)",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "Merkez Ankara",
+     "Erzurum ve Sivas kongrelerinin ardından Heyet-i Temsiliye'nin merkezi olarak Ankara belirlendi. Heyet 18 Aralık 1919'da Sivas'tan yola çıktı."
+    ],
+    [
+     "O AN",
+     "Dikmen sırtlarında",
+     "Kayseri, Hacıbektaş, Mucur ve Kırşehir üzerinden ilerleyen heyet, 27 Aralık 1919 öğleden sonra Dikmen sırtlarına ulaştı ve Ankara halkı tarafından karşılandı."
+    ],
+    [
+     "SONRASI",
+     "Ziraat Mektebi",
+     "Mustafa Kemal Paşa, TBMM'nin açıldığı 23 Nisan 1920'ye kadar yaklaşık dört ay boyunca Ankara'daki Ziraat Mektebi binasında çalıştı."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "118 gün",
+     "27 Aralık 1919'dan 23 Nisan 1920'ye kadar 118 gün geçti. Ziraat Mektebi binası bugün Meteoroloji Genel Müdürlüğü yerleşkesinde bulunuyor."
+    ]
+   ],
+   "ig_metin": "27 Aralık 1919'da Mustafa Kemal Paşa ve Heyet-i Temsiliye üyeleri Ankara'ya geldi.\n\nErzurum ve Sivas kongrelerinin ardından Heyet-i Temsiliye'nin merkezi olarak Ankara belirlenmişti. 18 Aralık 1919'da Sivas'tan yola çıkan heyet, Kayseri, Hacıbektaş, Mucur ve Kırşehir üzerinden ilerleyerek 27 Aralık öğleden sonra Dikmen sırtlarına ulaştı ve Ankara halkı tarafından karşılandı.\n\nMustafa Kemal Paşa, TBMM'nin açıldığı 23 Nisan 1920'ye kadar yaklaşık dört ay boyunca Ankara'daki Ziraat Mektebi binasında çalıştı. 27 Aralık, Ankara'da her yıl Atatürk'ün Ankara'ya gelişinin yıl dönümü olarak anılıyor.",
+   "fb_metin": "Tarihte bugün, 27 Aralık 1919.\n\n27 Aralık 1919'da Mustafa Kemal Paşa ve Heyet-i Temsiliye üyeleri Ankara'ya geldi.\n\nErzurum ve Sivas kongrelerinin ardından Heyet-i Temsiliye'nin merkezi olarak Ankara belirlenmişti. 18 Aralık 1919'da Sivas'tan yola çıkan heyet, Kayseri, Hacıbektaş, Mucur ve Kırşehir üzerinden ilerleyerek 27 Aralık öğleden sonra Dikmen sırtlarına ulaştı ve Ankara halkı tarafından karşılandı.\n\nMustafa Kemal Paşa, TBMM'nin açıldığı 23 Nisan 1920'ye kadar yaklaşık dört ay boyunca Ankara'daki Ziraat Mektebi binasında çalıştı. 27 Aralık, Ankara'da her yıl Atatürk'ün Ankara'ya gelişinin yıl dönümü olarak anılıyor.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#millimücadele",
+    "#ankara",
+    "#atatürk",
+    "#27aralık"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#Ankara",
+    "#Atatürk"
+   ]
+  }
+ ],
+ "diger": [
+  [
+   "1571",
+   null,
+   "Gezegen hareketi yasalarını bulan Alman gökbilimci Johannes Kepler doğdu."
+  ],
+  [
+   "1901",
+   null,
+   "Alman asıllı oyuncu ve şarkıcı Marlene Dietrich Berlin'de doğdu."
+  ]
+ ],
+ "diger_kaynaklar": "Britannica (On This Day)"
+}

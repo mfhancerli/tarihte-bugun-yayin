@@ -1,0 +1,158 @@
+{
+ "tarih": "2026-12-25",
+ "ay": "Aralık",
+ "gunno": "25",
+ "onaylandi": true,
+ "facebook": true,
+ "not": "Onaylandı (hesap sahibi, 10 Aralık 2026 gece): tümü.",
+ "liste": [
+  [
+   "1991",
+   null,
+   "Sovyetler Birliği Devlet Başkanı Mihail Gorbaçov görevinden istifa etti; aynı akşam Kremlin'deki Sovyet bayrağı indirildi.",
+   {
+    "hook": "Gorbaçov istifa etti",
+    "tipo_buyuk": "GORBAÇOV",
+    "tipo_alt": "İSTİFA",
+    "tipo_not": "Moskova · 1991",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1642",
+   null,
+   "Fizikçi Isaac Newton, o dönem İngiltere'de kullanılan Jülyen takvimine göre bugün doğdu.",
+   {
+    "hook": "Isaac Newton doğdu",
+    "tipo_buyuk": "ISAAC NEWTON",
+    "tipo_alt": "DOĞUM",
+    "tipo_not": "Woolsthorpe · 1642",
+    "tema": "normal"
+   }
+  ],
+  [
+   "800",
+   null,
+   "Frank Kralı Şarlman, Roma'da Papa III. Leo tarafından imparator olarak taç giydirildi.",
+   {
+    "hook": "Şarlman imparator oldu",
+    "tipo_buyuk": "ŞARLMAN",
+    "tipo_alt": "TAÇ GİYME",
+    "tipo_not": "Roma · 800",
+    "tema": "normal"
+   }
+  ]
+ ],
+ "gonderiler": [
+  {
+   "kod": "g1-gaziantep",
+   "tema": "normal",
+   "yil": "1921",
+   "hicri": null,
+   "hook": "Gaziantep'in kurtuluşu",
+   "short": "25 Aralık 1921'de Fransız birlikleri Antep'i boşalttı; şehirde işgal dönemi sona erdi.",
+   "tipo_buyuk": "GAZİANTEP",
+   "tipo_alt": "KURTULUŞ",
+   "tipo_not": "25 Aralık 1921",
+   "kaynaklar": "Kaynaklar: TÜBA (Millî Mücadele'nin Yerel Tarihi: Antep'in İşgali ve Kurtuluşu), TBMM (Genel Kurul tutanakları), DergiPark (Antep savunması üzerine makaleler)",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "Kuşatma ve açlık",
+     "Önce İngilizlerin, Ekim 1919 sonundan itibaren Fransızların işgal ettiği Antep, yaklaşık 11 ay kendi imkânlarıyla direndi ve açlık yüzünden 9 Şubat 1921'de düştü."
+    ],
+    [
+     "O AN",
+     "25 Aralık 1921",
+     "20 Ekim 1921'de imzalanan Ankara Antlaşması'yla Türkiye-Suriye sınırı çizildi. Fransız askerleri 25 Aralık'ta Antep'i terk etti ve işgal dönemi sona erdi."
+    ],
+    [
+     "SONRASI",
+     "Kurtuluş günü",
+     "25 Aralık, Gaziantep'te her yıl kurtuluş günü olarak kutlanıyor. Şehirde bu günün adını taşıyan Panorama 25 Aralık Müzesi de bulunuyor."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "\"Gazi\" unvanı",
+     "TBMM, Şubat 1921'de, şehir düşmeden hemen önce çıkardığı kanunla Antep'e \"Gazi\" unvanını verdi. Ayıntab böylece Gaziantep oldu."
+    ]
+   ],
+   "ig_metin": "25 Aralık 1921'de Fransız birlikleri Antep'i boşalttı ve şehirde Aralık 1918'de başlayan işgal dönemi sona erdi.\n\nMondros Mütarekesi'nin ardından önce İngilizlerin, Ekim 1919 sonundan itibaren de Fransızların işgal ettiği Antep, yaklaşık 11 ay kendi imkânlarıyla direndi. Açlığın son haddine vardığı şehir 9 Şubat 1921'de düştü. TBMM ise Şubat 1921'de, savunma henüz sürerken, şehre \"Gazi\" unvanını vermişti.\n\n20 Ekim 1921'de imzalanan Ankara Antlaşması'yla Türkiye-Suriye sınırı çizildi ve Fransız askerleri 25 Aralık'ta şehirden ayrıldı. Bu gün Gaziantep'te her yıl kurtuluş günü olarak kutlanıyor.",
+   "fb_metin": "Tarihte bugün, 25 Aralık 1921.\n\n25 Aralık 1921'de Fransız birlikleri Antep'i boşalttı ve şehirde Aralık 1918'de başlayan işgal dönemi sona erdi.\n\nMondros Mütarekesi'nin ardından önce İngilizlerin, Ekim 1919 sonundan itibaren de Fransızların işgal ettiği Antep, yaklaşık 11 ay kendi imkânlarıyla direndi. Açlığın son haddine vardığı şehir 9 Şubat 1921'de düştü. TBMM ise Şubat 1921'de, savunma henüz sürerken, şehre \"Gazi\" unvanını vermişti.\n\n20 Ekim 1921'de imzalanan Ankara Antlaşması'yla Türkiye-Suriye sınırı çizildi ve Fransız askerleri 25 Aralık'ta şehirden ayrıldı. Bu gün Gaziantep'te her yıl kurtuluş günü olarak kutlanıyor.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#millimücadele",
+    "#gaziantep",
+    "#kurtuluş",
+    "#25aralık"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#Gaziantep",
+    "#MilliMücadele"
+   ],
+   "soru": "Gaziantep'in kurtuluş kutlamalarına hiç katıldınız mı? Yorumlarda paylaşın."
+  },
+  {
+   "kod": "g2-cinnah",
+   "tema": "normal",
+   "yil": "1876",
+   "hicri": null,
+   "hook": "Pakistan'ın kurucusu Cinnah doğdu",
+   "short": "25 Aralık 1876'da Pakistan'ın kurucusu Muhammed Ali Cinnah Karaçi'de doğdu; bugün doğumunun 150. yılı.",
+   "tipo_buyuk": "CİNNAH",
+   "tipo_alt": "KAİD-İ AZAM",
+   "tipo_not": "1876-1948",
+   "kaynaklar": "Kaynaklar: TDV İslâm Ansiklopedisi (Cinnah, Muhammed Ali; Hindistan Müslümanları Birliği), Britannica (Mohammed Ali Jinnah), Pakistan Dışişleri Bakanlığı, Dawn",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "Karaçi'den Londra'ya",
+     "Cinnah, Karaçi'de ticaretle uğraşan bir ailenin çocuğu olarak doğdu. 1893'te Londra'da Lincoln's Inn'e girerek hukuk eğitimi aldı."
+    ],
+    [
+     "O AN",
+     "Müslüman Birliği",
+     "Uzun yıllar Hindistan Müslümanları Birliği'nin önderliğini yaptı. Birlik, Mart 1940'ta Lahor'da Müslümanlar için ayrı bir devlet talebini kabul etti."
+    ],
+    [
+     "SONRASI",
+     "İlk genel vali",
+     "14 Ağustos 1947'de Pakistan kuruldu ve Cinnah ülkenin ilk genel valisi oldu. 11 Eylül 1948'de Karaçi'de vefat etti."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "Tartışmalı doğum tarihi",
+     "Cinnah doğum tarihini 25 Aralık 1876 olarak belirtiyordu. Britannica'ya göre Karaçi'deki okul kayıtları ise 20 Ekim 1875 tarihini veriyor."
+    ]
+   ],
+   "ig_metin": "25 Aralık 1876'da Pakistan'ın kurucusu Muhammed Ali Cinnah, Karaçi'de doğdu. Bugün doğumunun 150. yıl dönümü.\n\nTicaretle uğraşan bir ailenin çocuğu olan Cinnah, 1893'te Londra'da Lincoln's Inn'e girerek hukuk eğitimi aldı. Uzun yıllar Hindistan Müslümanları Birliği'nin önderliğini yaptı; Birlik, Mart 1940'ta Lahor'da Müslümanlar için ayrı bir devlet talebini kabul etti.\n\n14 Ağustos 1947'de kurulan Pakistan'ın ilk genel valisi olan Cinnah, 11 Eylül 1948'de Karaçi'de vefat etti. Pakistan'da \"Kaid-i Azam\" (Büyük Önder) olarak anılıyor; doğum günü olan 25 Aralık ülkede resmî tatil.",
+   "fb_metin": "Tarihte bugün, 25 Aralık 1876.\n\n25 Aralık 1876'da Pakistan'ın kurucusu Muhammed Ali Cinnah, Karaçi'de doğdu. Bugün doğumunun 150. yıl dönümü.\n\nTicaretle uğraşan bir ailenin çocuğu olan Cinnah, 1893'te Londra'da Lincoln's Inn'e girerek hukuk eğitimi aldı. Uzun yıllar Hindistan Müslümanları Birliği'nin önderliğini yaptı; Birlik, Mart 1940'ta Lahor'da Müslümanlar için ayrı bir devlet talebini kabul etti.\n\n14 Ağustos 1947'de kurulan Pakistan'ın ilk genel valisi olan Cinnah, 11 Eylül 1948'de Karaçi'de vefat etti. Pakistan'da \"Kaid-i Azam\" (Büyük Önder) olarak anılıyor; doğum günü olan 25 Aralık ülkede resmî tatil.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#islamdünyası",
+    "#pakistan",
+    "#cinnah",
+    "#25aralık"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#Pakistan",
+    "#İslamDünyası"
+   ]
+  }
+ ],
+ "diger": [
+  [
+   "1977",
+   null,
+   "Sessiz sinemanın ünlü oyuncusu ve yönetmeni Charlie Chaplin, İsviçre'de öldü."
+  ],
+  [
+   "1899",
+   null,
+   "ABD'li sinema oyuncusu Humphrey Bogart doğdu."
+  ]
+ ],
+ "diger_kaynaklar": "Britannica (On This Day)"
+}
