@@ -1,0 +1,158 @@
+{
+ "tarih": "2026-12-10",
+ "ay": "Aralık",
+ "gunno": "10",
+ "onaylandi": true,
+ "facebook": true,
+ "not": "Onaylandı (hesap sahibi, 10 Aralık 2026 ~13:40): tümü; HASSAS Plevne tek tek onaylandı, tema normal (koyu önerildi, seçilmedi). Bu gün yalnızca hikâyeler paylaşıldı (gönderi yok).",
+ "liste": [
+  [
+   "1948",
+   null,
+   "BM Genel Kurulu, İnsan Hakları Evrensel Beyannamesi'ni Paris'te kabul etti.",
+   {
+    "hook": "İnsan Hakları Evrensel Beyannamesi",
+    "tipo_buyuk": "İNSAN HAKLARI",
+    "tipo_alt": "EVRENSEL BEYANNAME",
+    "tipo_not": "Paris · 1948",
+    "tema": "normal"
+   }
+  ],
+  [
+   "2015",
+   null,
+   "Aziz Sancar, Nobel Kimya Ödülü'nü Stockholm'de düzenlenen törenle aldı.",
+   {
+    "hook": "Aziz Sancar Nobel'ini aldı",
+    "tipo_buyuk": "AZİZ SANCAR",
+    "tipo_alt": "NOBEL KİMYA ÖDÜLÜ",
+    "tipo_not": "Stockholm · 2015",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1936",
+   null,
+   "İngiltere Kralı VIII. Edward, tahttan feragat belgesini imzaladı.",
+   {
+    "hook": "Kral tahttan feragat etti",
+    "tipo_buyuk": "VIII. EDWARD",
+    "tipo_alt": "TAHTTAN FERAGAT",
+    "tipo_not": "Fort Belvedere · 1936",
+    "tema": "normal"
+   }
+  ]
+ ],
+ "gonderiler": [
+  {
+   "kod": "g1-regaib",
+   "tema": "normal",
+   "yil": "2026",
+   "hicri": "1448",
+   "hook": "Üç aylar başladı: Regaib Kandili",
+   "short": "Diyanet takvimine göre bugün üç aylar başlıyor; bu akşam Regaib Kandili idrak ediliyor.",
+   "tipo_buyuk": "REGAİB KANDİLİ",
+   "tipo_alt": "ÜÇ AYLAR",
+   "tipo_not": "1 Receb 1448",
+   "kaynaklar": "Kaynaklar: Diyanet İşleri Başkanlığı (Dinî Günler Takvimi; Regaib Kandili), TDV İslâm Ansiklopedisi (Receb; Üç Aylar; Regāibiyye)",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "Üç aylar başladı",
+     "Diyanet İşleri Başkanlığı'nın takvimine göre Receb ayı 10 Aralık 2026'da başladı. Receb, Şaban ve Ramazan aylarına birlikte üç aylar denir."
+    ],
+    [
+     "O AN",
+     "Receb'in ilk cuma gecesi",
+     "Hicri takvimin yedinci ayı olan Receb'in ilk cuma gecesine Regaib gecesi denir. Bu yıl Receb'in ilk günü ile ilk cuma gecesi aynı güne denk geldi."
+    ],
+    [
+     "SONRASI",
+     "Üç ayların kandilleri",
+     "Regaib'in ardından Receb'in yirmi yedinci gecesi Mi'rac, Şaban'ın on beşinci gecesi Berat, Ramazan'ın yirmi yedinci gecesi de Kadir gecesi olarak idrak edilir."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "Regāibiyye",
+     "Türk-İslam kültüründe Regaib gecesi cami ve tekkelerde özel programlarla idrak edilir. Bu gece için yazılan şiirlere \"regāibiyye\" adı verilir."
+    ]
+   ],
+   "ig_metin": "Diyanet İşleri Başkanlığı'nın takvimine göre bugün, 10 Aralık 2026 (1 Receb 1448), üç aylar başlıyor ve bu akşam Regaib Kandili idrak ediliyor.\n\nHicri takvimin yedinci ayı olan Receb'in ilk cuma gecesine Regaib gecesi denir. Bu yıl Receb ayının ilk günü ile ilk cuma gecesi aynı güne denk geldi. Receb, Şaban ve Ramazan aylarından oluşan üç aylarda Regaib'in ardından Receb'in yirmi yedinci gecesi Mi'rac, Şaban'ın on beşinci gecesi Berat, Ramazan'ın yirmi yedinci gecesi de Kadir gecesi olarak idrak edilir.\n\nDiyanet takvimine göre Miraç Kandili 4 Ocak 2027'de, Berat Kandili 22 Ocak 2027'de idrak edilecek.",
+   "fb_metin": "Tarihte bugün, 10 Aralık 2026.\n\nDiyanet İşleri Başkanlığı'nın takvimine göre bugün, 10 Aralık 2026 (1 Receb 1448), üç aylar başlıyor ve bu akşam Regaib Kandili idrak ediliyor.\n\nHicri takvimin yedinci ayı olan Receb'in ilk cuma gecesine Regaib gecesi denir. Bu yıl Receb ayının ilk günü ile ilk cuma gecesi aynı güne denk geldi. Receb, Şaban ve Ramazan aylarından oluşan üç aylarda Regaib'in ardından Receb'in yirmi yedinci gecesi Mi'rac, Şaban'ın on beşinci gecesi Berat, Ramazan'ın yirmi yedinci gecesi de Kadir gecesi olarak idrak edilir.\n\nDiyanet takvimine göre Miraç Kandili 4 Ocak 2027'de, Berat Kandili 22 Ocak 2027'de idrak edilecek.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#islamtarihi",
+    "#regaibkandili",
+    "#üçaylar",
+    "#10aralık"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#RegaibKandili",
+    "#ÜçAylar"
+   ],
+   "soru": "Regaib Kandiliniz mübarek olsun."
+  },
+  {
+   "kod": "g2-plevne",
+   "tema": "normal",
+   "yil": "1877",
+   "hicri": "1294",
+   "hook": "Plevne savunması sona erdi",
+   "short": "10 Aralık 1877'de kuşatmayı yarmaya çalışan Gazi Osman Paşa yaralandı ve Plevne teslim oldu.",
+   "tipo_buyuk": "PLEVNE",
+   "tipo_alt": "GAZİ OSMAN PAŞA",
+   "tipo_not": "93 Harbi · 1877",
+   "kaynaklar": "Kaynaklar: TDV İslâm Ansiklopedisi (Plevne Muharebeleri; Gazi Osman Paşa; Doksanüç Harbi), Britannica (Siege of Pleven), Belleten",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "Temmuz 1877'den beri",
+     "1877-1878 Osmanlı-Rus Savaşı'nda (93 Harbi) Osman Paşa'nın birlikleri, Temmuz 1877'den itibaren bugünkü Bulgaristan'daki Plevne'yi savundu."
+    ],
+    [
+     "O AN",
+     "Yarma girişimi",
+     "10 Aralık 1877 sabahı Osman Paşa ordusunu ikiye ayırarak kuşatma hattını yarmaya girişti. Bu sırada yaralandı ve teslim olmak zorunda kaldı."
+    ],
+    [
+     "SONRASI",
+     "İstanbul yolu açıldı",
+     "Plevne'nin düşmesi Rus kuvvetlerine İstanbul yolunu açtı. Ardından Sırbistan da Osmanlı Devleti'ne savaş ilan etti."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "\"Gazi\" unvanı",
+     "Osman Paşa'nın en büyük başarısı 11 Eylül 1877'deki III. Plevne Muharebesi'ydi. Bu zaferin ardından Sultan II. Abdülhamid ona \"gazi\" unvanı verdi."
+    ]
+   ],
+   "ig_metin": "10 Aralık 1877'de Plevne savunması sona erdi: Gazi Osman Paşa, kuşatmayı yarma girişimi sırasında yaralandı ve teslim olmak zorunda kaldı.\n\nOsman Paşa'nın birlikleri Temmuz 1877'den beri bugünkü Bulgaristan'daki Plevne'yi savunuyordu. Rus ve Rumen saldırılarını püskürten Osman Paşa'nın en büyük başarısı, 11 Eylül 1877'deki III. Plevne Muharebesi oldu. Bu zaferin ardından Sultan II. Abdülhamid ona \"gazi\" unvanı verdi.\n\nKuşatma uzayınca Osman Paşa, 10 Aralık sabahı ordusunu ikiye ayırarak kuşatma hattını yarmaya girişti. Bu sırada yaralandı ve teslim olmak zorunda kaldı. Plevne'nin düşmesi Rus kuvvetlerine İstanbul yolunu açtı.",
+   "fb_metin": "Tarihte bugün, 10 Aralık 1877.\n\n10 Aralık 1877'de Plevne savunması sona erdi: Gazi Osman Paşa, kuşatmayı yarma girişimi sırasında yaralandı ve teslim olmak zorunda kaldı.\n\nOsman Paşa'nın birlikleri Temmuz 1877'den beri bugünkü Bulgaristan'daki Plevne'yi savunuyordu. Rus ve Rumen saldırılarını püskürten Osman Paşa'nın en büyük başarısı, 11 Eylül 1877'deki III. Plevne Muharebesi oldu. Bu zaferin ardından Sultan II. Abdülhamid ona \"gazi\" unvanı verdi.\n\nKuşatma uzayınca Osman Paşa, 10 Aralık sabahı ordusunu ikiye ayırarak kuşatma hattını yarmaya girişti. Bu sırada yaralandı ve teslim olmak zorunda kaldı. Plevne'nin düşmesi Rus kuvvetlerine İstanbul yolunu açtı.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#osmanlıtarihi",
+    "#plevne",
+    "#gaziosmanpaşa",
+    "#93harbi"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#Plevne",
+    "#GaziOsmanPaşa"
+   ]
+  }
+ ],
+ "diger": [
+  [
+   "1815",
+   null,
+   "Bilgisayar tarihinin ilk programcılarından sayılan İngiliz matematikçi Ada Lovelace doğdu."
+  ],
+  [
+   "1901",
+   null,
+   "İlk Nobel ödülleri, Alfred Nobel'in ölümünün beşinci yıl dönümünde sahiplerine verildi."
+  ]
+ ],
+ "diger_kaynaklar": "Britannica (Ada Lovelace), NobelPrize.org (The very first Nobel Prizes)"
+}
