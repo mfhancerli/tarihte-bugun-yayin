@@ -1,0 +1,110 @@
+{
+ "tarih": "2026-12-18",
+ "ay": "Aralık",
+ "gunno": "18",
+ "onaylandi": false,
+ "facebook": true,
+ "not": "Onay bekliyor (Aralık partisi, 10 Aralık 2026'da üretildi).",
+ "liste": [
+  [
+   "1923",
+   null,
+   "Türkiye ile Macaristan arasında Dostluk Antlaşması imzalandı.",
+   {
+    "hook": "Türk-Macar Dostluk Antlaşması",
+    "tipo_buyuk": "TÜRKİYE-MACARİSTAN",
+    "tipo_alt": "DOSTLUK ANTLAŞMASI",
+    "tipo_not": "1923",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1956",
+   null,
+   "Japonya, Birleşmiş Milletler'e üye olarak kabul edildi.",
+   {
+    "hook": "Japonya BM'ye katıldı",
+    "tipo_buyuk": "JAPONYA",
+    "tipo_alt": "BM ÜYELİĞİ",
+    "tipo_not": "New York · 1956",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1865",
+   null,
+   "ABD'de köleliği yasaklayan Anayasa'nın 13. Değişikliği'nin yürürlüğe girdiği ilan edildi.",
+   {
+    "hook": "ABD'de kölelik yasaklandı",
+    "tipo_buyuk": "13. DEĞİŞİKLİK",
+    "tipo_alt": "KÖLELİĞİN SONU",
+    "tipo_not": "Washington · 1865",
+    "tema": "normal"
+   }
+  ]
+ ],
+ "gonderiler": [
+  {
+   "kod": "g1-arapdili",
+   "tema": "normal",
+   "yil": "1973",
+   "hicri": null,
+   "hook": "18 Aralık: Dünya Arap Dili Günü",
+   "short": "18 Aralık 1973'te BM Genel Kurulu Arapçayı resmî dilleri arasına aldı; bu gün Dünya Arap Dili Günü olarak kutlanıyor.",
+   "tipo_buyuk": "ARAPÇA",
+   "tipo_alt": "DÜNYA ARAP DİLİ GÜNÜ",
+   "tipo_not": "BM · 1973",
+   "kaynaklar": "Kaynaklar: Birleşmiş Milletler (A/RES/3190; Arabic Language Day), UNESCO",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "BM kuruluşlarında Arapça",
+     "Arapça, daha önce UNESCO ve FAO gibi BM uzman kuruluşlarında çalışma dili olarak kullanılıyordu."
+    ],
+    [
+     "O AN",
+     "3190 sayılı karar",
+     "18 Aralık 1973'te BM Genel Kurulu, Arapçayı Genel Kurul'un ve ana komitelerinin resmî ve çalışma dilleri arasına aldı."
+    ],
+    [
+     "SONRASI",
+     "Altı resmî dilden biri",
+     "Arapça böylece BM'nin altıncı resmî dili oldu. Kararın yıl dönümü 2012'den beri Dünya Arap Dili Günü olarak kutlanıyor."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "400 milyondan fazla kişi",
+     "BM'ye göre Arapça, bugün her gün 400 milyondan fazla insan tarafından kullanılıyor ve dünyada en yaygın konuşulan dillerden biri."
+    ]
+   ],
+   "ig_metin": "18 Aralık 1973'te Birleşmiş Milletler Genel Kurulu, 3190 sayılı kararla Arapçayı Genel Kurul'un ve ana komitelerinin resmî ve çalışma dilleri arasına aldı.\n\nKur'an-ı Kerim'in dili olan Arapça, daha önce UNESCO ve FAO gibi BM uzman kuruluşlarında çalışma dili olarak kullanılıyordu. Bu kararla Arapça, BM'nin altıncı resmî dili oldu; Güvenlik Konseyi'nde de 1982'den itibaren kullanılmaya başlandı.\n\nKararın yıl dönümü olan 18 Aralık, 2012'den beri her yıl Dünya Arap Dili Günü olarak kutlanıyor. BM'ye göre Arapça bugün her gün 400 milyondan fazla insan tarafından kullanılıyor.",
+   "fb_metin": "Tarihte bugün, 18 Aralık 1973.\n\n18 Aralık 1973'te Birleşmiş Milletler Genel Kurulu, 3190 sayılı kararla Arapçayı Genel Kurul'un ve ana komitelerinin resmî ve çalışma dilleri arasına aldı.\n\nKur'an-ı Kerim'in dili olan Arapça, daha önce UNESCO ve FAO gibi BM uzman kuruluşlarında çalışma dili olarak kullanılıyordu. Bu kararla Arapça, BM'nin altıncı resmî dili oldu; Güvenlik Konseyi'nde de 1982'den itibaren kullanılmaya başlandı.\n\nKararın yıl dönümü olan 18 Aralık, 2012'den beri her yıl Dünya Arap Dili Günü olarak kutlanıyor. BM'ye göre Arapça bugün her gün 400 milyondan fazla insan tarafından kullanılıyor.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#islamdünyası",
+    "#arapça",
+    "#dünyaarapdiligünü",
+    "#18aralık"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#Arapça",
+    "#DünyaArapDiliGünü"
+   ],
+   "soru": "Arapça öğrenmeyi denediniz mi? Yorumlarda paylaşın."
+  }
+ ],
+ "diger": [
+  [
+   "1892",
+   null,
+   "Çaykovski'nin Fındıkkıran balesinin ilk gösterimi St. Petersburg'da yapıldı."
+  ],
+  [
+   "1946",
+   null,
+   "ABD'li yönetmen Steven Spielberg doğdu."
+  ]
+ ],
+ "diger_kaynaklar": "Britannica (On This Day)"
+}

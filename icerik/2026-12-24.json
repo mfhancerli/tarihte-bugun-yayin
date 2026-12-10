@@ -1,0 +1,109 @@
+{
+ "tarih": "2026-12-24",
+ "ay": "Aralık",
+ "gunno": "24",
+ "onaylandi": false,
+ "facebook": true,
+ "not": "Onay bekliyor (Aralık partisi, 10 Aralık 2026'da üretildi).",
+ "liste": [
+  [
+   "1963",
+   null,
+   "Türkiye Radyo-Televizyon Kurumu'nu kuran 359 sayılı TRT Kanunu kabul edildi.",
+   {
+    "hook": "TRT Kanunu kabul edildi",
+    "tipo_buyuk": "TRT",
+    "tipo_alt": "359 SAYILI KANUN",
+    "tipo_not": "Ankara · 1963",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1968",
+   null,
+   "Apollo 8 astronotları, Ay yörüngesinden Dünya'nın doğuşunu gösteren ünlü fotoğrafı çekti.",
+   {
+    "hook": "Ay yörüngesinden Dünya",
+    "tipo_buyuk": "APOLLO 8",
+    "tipo_alt": "DÜNYA'NIN DOĞUŞU",
+    "tipo_not": "NASA · 1968",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1914",
+   null,
+   "I. Dünya Savaşı'nda Batı Cephesi'nin bazı bölgelerinde askerler kendiliğinden ateşkes yaptı; bu olay Noel Ateşkesi olarak anılıyor.",
+   {
+    "hook": "Cephede Noel Ateşkesi",
+    "tipo_buyuk": "BATI CEPHESİ",
+    "tipo_alt": "NOEL ATEŞKESİ",
+    "tipo_not": "1914",
+    "tema": "normal"
+   }
+  ]
+ ],
+ "gonderiler": [
+  {
+   "kod": "g1-libya",
+   "tema": "normal",
+   "yil": "1951",
+   "hicri": null,
+   "hook": "Libya bağımsızlığının 75. yılı",
+   "short": "24 Aralık 1951'de Libya, Kral İdris I yönetiminde bağımsızlığını ilan etti; BM kararıyla bağımsız olan ilk ülke oldu.",
+   "tipo_buyuk": "LİBYA",
+   "tipo_alt": "BAĞIMSIZLIK",
+   "tipo_not": "24 Aralık 1951",
+   "kaynaklar": "Kaynaklar: Britannica (Libya), BM (A/2032; 289 (IV) sayılı karar), PBS, TDV İslâm Ansiklopedisi (Trablusgarp), DergiPark",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "Osmanlı Trablusgarp'ı",
+     "Trablus 1551'de Osmanlı yönetimine girdi ve bölge Trablusgarp adıyla anıldı. 1911'deki İtalyan işgalinin ardından Osmanlı, 1912'de Uşi Antlaşması ile bölgeden çekildi."
+    ],
+    [
+     "O AN",
+     "24 Aralık 1951",
+     "II. Dünya Savaşı'ndan sonra İngiliz ve Fransız yönetimindeki bölge için BM 1949'da bağımsızlık kararı almıştı. Kral İdris I, 24 Aralık 1951'de bağımsızlığı ilan etti."
+    ],
+    [
+     "SONRASI",
+     "BM kararıyla ilk",
+     "Libya, bağımsızlığını BM kararıyla kazanan ilk ülke oldu. BM Genel Kurulu, 21 Kasım 1949'da bağımsızlığın 1 Ocak 1952'den önce gerçekleşmesini kararlaştırmıştı."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "Senusi lider",
+     "Kral İdris, Senusiyye tarikatının lideriydi. 1 Eylül 1969'daki askerî darbeyle iktidardan uzaklaştırıldı."
+    ]
+   ],
+   "ig_metin": "24 Aralık 1951'de Libya, Kral İdris I yönetiminde bağımsızlığını ilan etti. Bugün bağımsızlığın 75. yıl dönümü.\n\nTrablus 1551'de Osmanlı Devleti'ne katıldı; bölge Trablusgarp adıyla anılıyordu. 1911'deki İtalyan işgalinin ardından Osmanlı Devleti, 18 Ekim 1912'de imzalanan Uşi Antlaşması ile bölgeden çekildi. II. Dünya Savaşı'ndan sonra İngiliz ve Fransız yönetimine geçen bölge için BM Genel Kurulu, 21 Kasım 1949'da Libya'nın 1 Ocak 1952'den önce bağımsız olmasını kararlaştırdı.\n\nLibya, bağımsızlığını BM kararıyla kazanan ilk ülke oldu. Kral İdris, 1 Eylül 1969'daki askerî darbeyle iktidardan uzaklaştırıldı.",
+   "fb_metin": "Tarihte bugün, 24 Aralık 1951.\n\n24 Aralık 1951'de Libya, Kral İdris I yönetiminde bağımsızlığını ilan etti. Bugün bağımsızlığın 75. yıl dönümü.\n\nTrablus 1551'de Osmanlı Devleti'ne katıldı; bölge Trablusgarp adıyla anılıyordu. 1911'deki İtalyan işgalinin ardından Osmanlı Devleti, 18 Ekim 1912'de imzalanan Uşi Antlaşması ile bölgeden çekildi. II. Dünya Savaşı'ndan sonra İngiliz ve Fransız yönetimine geçen bölge için BM Genel Kurulu, 21 Kasım 1949'da Libya'nın 1 Ocak 1952'den önce bağımsız olmasını kararlaştırdı.\n\nLibya, bağımsızlığını BM kararıyla kazanan ilk ülke oldu. Kral İdris, 1 Eylül 1969'daki askerî darbeyle iktidardan uzaklaştırıldı.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#islamdünyası",
+    "#libya",
+    "#trablusgarp",
+    "#24aralık"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#Libya",
+    "#İslamDünyası"
+   ]
+  }
+ ],
+ "diger": [
+  [
+   "1871",
+   null,
+   "Verdi'nin Aida operası ilk kez Kahire'deki Hidiv Operası'nda sahnelendi."
+  ],
+  [
+   "1814",
+   null,
+   "ABD ile Birleşik Krallık arasındaki 1812 Savaşı'nı bitiren Gent Antlaşması imzalandı."
+  ]
+ ],
+ "diger_kaynaklar": "Britannica, BBC Music Magazine"
+}
