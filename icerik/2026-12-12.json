@@ -1,0 +1,110 @@
+{
+ "tarih": "2026-12-12",
+ "ay": "Aralık",
+ "gunno": "12",
+ "onaylandi": true,
+ "facebook": true,
+ "not": "Onaylandı (hesap sahibi, 10 Aralık 2026 ~21:00): tümü.",
+ "liste": [
+  [
+   "1925",
+   null,
+   "İran'da Kurucu Meclis, Kaçar hanedanının yerine Rıza Han'ı şah ilan etti; Pehlevi hanedanı dönemi başladı.",
+   {
+    "hook": "Rıza Han şah ilan edildi",
+    "tipo_buyuk": "RIZA HAN",
+    "tipo_alt": "PEHLEVİ HANEDANI",
+    "tipo_not": "Tahran · 1925",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1901",
+   null,
+   "Marconi, İngiltere'den gönderilen ilk transatlantik radyo sinyalini Newfoundland'daki St. John's'ta aldı.",
+   {
+    "hook": "Okyanusu aşan ilk radyo sinyali",
+    "tipo_buyuk": "MARCONI",
+    "tipo_alt": "TRANSATLANTİK SİNYAL",
+    "tipo_not": "Poldhu → St. John's · 1901",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1963",
+   null,
+   "Kenya, Birleşik Krallık'tan bağımsızlığını kazandı.",
+   {
+    "hook": "Kenya bağımsız oldu",
+    "tipo_buyuk": "KENYA",
+    "tipo_alt": "BAĞIMSIZLIK",
+    "tipo_not": "Nairobi · 1963",
+    "tema": "normal"
+   }
+  ]
+ ],
+ "gonderiler": [
+  {
+   "kod": "g1-aytmatov",
+   "tema": "normal",
+   "yil": "1928",
+   "hicri": null,
+   "hook": "Cemile'nin yazarı Cengiz Aytmatov doğdu",
+   "short": "12 Aralık 1928'de Kırgız ve Rus edebiyatının önemli isimlerinden Cengiz Aytmatov, Kırgızistan'da doğdu.",
+   "tipo_buyuk": "CENGİZ AYTMATOV",
+   "tipo_alt": "KIRGIZ YAZAR",
+   "tipo_not": "1928-2008",
+   "kaynaklar": "Kaynaklar: Britannica (Chingiz Aytmatov), Anadolu Ajansı, Habertürk, NTV",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "Talas'ta bir köy",
+     "Cengiz Aytmatov, 12 Aralık 1928'de Kırgızistan'ın Talas bölgesindeki Şeker köyünde doğdu. Babası Törekul Aytmatov 1937'de tutuklandı ve 1938'de kurşuna dizildi."
+    ],
+    [
+     "O AN",
+     "Cemile'den Beyaz Gemi'ye",
+     "Hem Kırgızca hem Rusça yazdı. 1958'de yayımlanan Cemile'yi Elveda Gülsarı, Beyaz Gemi ve Selvi Boylum Al Yazmalım gibi eserler izledi."
+    ],
+    [
+     "SONRASI",
+     "Gün Olur Asra Bedel",
+     "Gün Olur Asra Bedel 1980'de yayımlandı. Romandaki \"mankurt\" kavramı, geçmişine ve değerlerine yabancılaşan insanı anlatmak için kullanılır hâle geldi."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "Babasının yanında",
+     "Büyükelçi olarak da görev yapan Aytmatov 10 Haziran 2008'de vefat etti. Babasının da yattığı Ata-Beyit anıt mezarlığına defnedildi."
+    ]
+   ],
+   "ig_metin": "12 Aralık 1928'de Kırgız ve Rus edebiyatının önemli isimlerinden Cengiz Aytmatov, Kırgızistan'ın Talas bölgesindeki Şeker köyünde doğdu.\n\nBabası Törekul Aytmatov 1937'de tutuklanmış, 1938'de kurşuna dizilmişti. Aytmatov'un eserleri arasında 1958'de yayımlanan Cemile, Elveda Gülsarı, Beyaz Gemi ve Selvi Boylum Al Yazmalım da var.\n\nGün Olur Asra Bedel 1980'de yayımlandı. Romandaki \"mankurt\" kavramı, kendi geçmişine ve değerlerine yabancılaşan insanı anlatmak için kullanılır hâle geldi. Büyükelçi olarak da görev yapan Aytmatov, 10 Haziran 2008'de Almanya'da vefat etti ve Bişkek yakınındaki Ata-Beyit'te, babasının da yattığı anıt mezarlığa defnedildi.",
+   "fb_metin": "Tarihte bugün, 12 Aralık 1928.\n\n12 Aralık 1928'de Kırgız ve Rus edebiyatının önemli isimlerinden Cengiz Aytmatov, Kırgızistan'ın Talas bölgesindeki Şeker köyünde doğdu.\n\nBabası Törekul Aytmatov 1937'de tutuklanmış, 1938'de kurşuna dizilmişti. Aytmatov'un eserleri arasında 1958'de yayımlanan Cemile, Elveda Gülsarı, Beyaz Gemi ve Selvi Boylum Al Yazmalım da var.\n\nGün Olur Asra Bedel 1980'de yayımlandı. Romandaki \"mankurt\" kavramı, kendi geçmişine ve değerlerine yabancılaşan insanı anlatmak için kullanılır hâle geldi. Büyükelçi olarak da görev yapan Aytmatov, 10 Haziran 2008'de Almanya'da vefat etti ve Bişkek yakınındaki Ata-Beyit'te, babasının da yattığı anıt mezarlığa defnedildi.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#türkdünyası",
+    "#cengizaytmatov",
+    "#kırgızistan",
+    "#12aralık"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#CengizAytmatov",
+    "#TürkDünyası"
+   ],
+   "soru": "Aytmatov'un en sevdiğiniz kitabı hangisi? Yorumlarda paylaşın."
+  }
+ ],
+ "diger": [
+  [
+   "1911",
+   null,
+   "İngiltere Kralı V. George, Hindistan'ın başkentinin Kalküta'dan Delhi'ye taşınacağını duyurdu."
+  ],
+  [
+   "1915",
+   null,
+   "ABD'li şarkıcı ve oyuncu Frank Sinatra doğdu."
+  ]
+ ],
+ "diger_kaynaklar": "Britannica (On This Day), AP (Today in History)"
+}
