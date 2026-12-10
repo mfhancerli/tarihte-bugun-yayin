@@ -1,0 +1,109 @@
+{
+ "tarih": "2026-12-29",
+ "ay": "Aralık",
+ "gunno": "29",
+ "onaylandi": true,
+ "facebook": true,
+ "not": "Onaylandı (hesap sahibi, 10 Aralık 2026 gece): tümü; HASSAS Kardak tek tek onaylandı, tema normal.",
+ "liste": [
+  [
+   "1845",
+   null,
+   "Teksas, ABD'nin 28. eyaleti olarak Birliğe katıldı.",
+   {
+    "hook": "Teksas ABD'ye katıldı",
+    "tipo_buyuk": "TEKSAS",
+    "tipo_alt": "28. EYALET",
+    "tipo_not": "ABD · 1845",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1959",
+   null,
+   "Fizikçi Richard Feynman, nanoteknolojinin habercisi sayılan \"Aşağıda Bolca Yer Var\" konuşmasını yaptı.",
+   {
+    "hook": "Nanoteknolojinin habercisi",
+    "tipo_buyuk": "FEYNMAN",
+    "tipo_alt": "KONUŞMA",
+    "tipo_not": "Pasadena · 1959",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1934",
+   null,
+   "Japonya, büyük savaş gemilerinin tonajını sınırlayan Washington Deniz Antlaşması'nı feshettiğini bildirdi; antlaşma 1936 sonunda sona erecekti.",
+   {
+    "hook": "Japonya antlaşmayı feshetti",
+    "tipo_buyuk": "JAPONYA",
+    "tipo_alt": "DENİZ ANTLAŞMASI",
+    "tipo_not": "1934",
+    "tema": "normal"
+   }
+  ]
+ ],
+ "gonderiler": [
+  {
+   "kod": "g1-kardak",
+   "tema": "normal",
+   "yil": "1995",
+   "hicri": null,
+   "hook": "Türkiye'den Kardak notası",
+   "short": "29 Aralık 1995'te Türkiye, Kardak kayalıklarının kendisine ait olduğunu Yunanistan'a bildirdi.",
+   "tipo_buyuk": "KARDAK",
+   "tipo_alt": "EGE",
+   "tipo_not": "29 Aralık 1995",
+   "kaynaklar": "Kaynaklar: Ankara Üniversitesi (The Turkish Yearbook of International Relations, 1997), Anadolu Ajansı / CNN Türk, Gazete Vatan, YÖK Ulusal Tez Merkezi",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "Karaya oturan gemi",
+     "25 Aralık 1995'te Türk yük gemisi Figen Akat, Bodrum ile Kalimnos arasındaki Kardak kayalıklarında karaya oturdu. Yunanistan kazanın kendi karasularında olduğunu ileri sürdü."
+    ],
+    [
+     "O AN",
+     "29 Aralık 1995",
+     "Gemi 28 Aralık'ta Türk limanına çekildi. Ertesi gün Türkiye, Yunanistan'a verdiği notayla kayalıkların Muğla'nın Bodrum ilçesine bağlı olduğunu bildirdi."
+    ],
+    [
+     "SONRASI",
+     "Ocak 1996",
+     "Anlaşmazlık Ocak 1996'nın sonunda tırmandı ve iki ülkenin savaş gemileri ile komandolarını karşı karşıya getirdi. 31 Ocak 1996'da ABD arabuluculuğuyla taraflar çekildi."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "İki ad",
+     "Kayalıklar Türkiye'de Kardak, Yunanistan'da İmia olarak anılıyor. Türkiye kayalıkları Bodrum'a, Yunanistan ise Kalimnos'a bağlı sayıyor."
+    ]
+   ],
+   "ig_metin": "29 Aralık 1995'te Türkiye, Yunanistan'a verdiği notayla Ege'deki Kardak kayalıklarının Muğla'nın Bodrum ilçesine bağlı olduğunu bildirdi.\n\nOlaylar, Türk yük gemisi Figen Akat'ın 25 Aralık'ta Bodrum ile Kalimnos arasındaki kayalıklarda karaya oturmasıyla başlamıştı. Yunanistan kazanın kendi karasularında olduğunu ileri sürdü; gemi 28 Aralık'ta Yunan römorkörlerince Türk limanına çekildi. Kayalıklar Türkiye'de Kardak, Yunanistan'da İmia olarak adlandırılıyor.\n\nAnlaşmazlık Ocak 1996'nın sonunda tırmanarak iki ülkenin savaş gemilerini ve komandolarını karşı karşıya getirdi. 31 Ocak 1996'da ABD'nin arabuluculuğuyla taraflar bölgeden çekildi ve kriz yatıştı.",
+   "fb_metin": "Tarihte bugün, 29 Aralık 1995.\n\n29 Aralık 1995'te Türkiye, Yunanistan'a verdiği notayla Ege'deki Kardak kayalıklarının Muğla'nın Bodrum ilçesine bağlı olduğunu bildirdi.\n\nOlaylar, Türk yük gemisi Figen Akat'ın 25 Aralık'ta Bodrum ile Kalimnos arasındaki kayalıklarda karaya oturmasıyla başlamıştı. Yunanistan kazanın kendi karasularında olduğunu ileri sürdü; gemi 28 Aralık'ta Yunan römorkörlerince Türk limanına çekildi. Kayalıklar Türkiye'de Kardak, Yunanistan'da İmia olarak adlandırılıyor.\n\nAnlaşmazlık Ocak 1996'nın sonunda tırmanarak iki ülkenin savaş gemilerini ve komandolarını karşı karşıya getirdi. 31 Ocak 1996'da ABD'nin arabuluculuğuyla taraflar bölgeden çekildi ve kriz yatıştı.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#türkiyetarihi",
+    "#kardak",
+    "#ege",
+    "#29aralık"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#Kardak",
+    "#Ege"
+   ]
+  }
+ ],
+ "diger": [
+  [
+   "1808",
+   null,
+   "ABD'nin 17. başkanı Andrew Johnson doğdu."
+  ],
+  [
+   "1989",
+   null,
+   "Oyun yazarı Václav Havel, Çekoslovakya'nın cumhurbaşkanı seçildi."
+  ]
+ ],
+ "diger_kaynaklar": "Britannica (On This Day)"
+}

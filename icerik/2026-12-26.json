@@ -1,0 +1,110 @@
+{
+ "tarih": "2026-12-26",
+ "ay": "Aralık",
+ "gunno": "26",
+ "onaylandi": true,
+ "facebook": true,
+ "not": "Onaylandı (hesap sahibi, 10 Aralık 2026 gece): tümü; HASSAS takvim ve saat kanunları tek tek onaylandı, tema normal.",
+ "liste": [
+  [
+   "1991",
+   null,
+   "Sovyetler Birliği Yüksek Sovyeti'nin Cumhuriyetler Konseyi, Birliğin sona erdiğini kabul eden bildiriyi onayladı.",
+   {
+    "hook": "Sovyetler Birliği resmen dağıldı",
+    "tipo_buyuk": "SSCB",
+    "tipo_alt": "DAĞILIŞ",
+    "tipo_not": "Moskova · 1991",
+    "tema": "normal"
+   }
+  ],
+  [
+   "2004",
+   null,
+   "Sumatra Adası açıklarında meydana gelen büyük deprem Hint Okyanusu'nu saran bir tsunamiye yol açtı; en ağır kayıp Endonezya'nın Aceh bölgesinde yaşandı.",
+   {
+    "hook": "Hint Okyanusu tsunamisi",
+    "tipo_buyuk": "TSUNAMİ",
+    "tipo_alt": "HİNT OKYANUSU",
+    "tipo_not": "Sumatra · 2004",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1898",
+   null,
+   "Marie ve Pierre Curie, radyum elementini keşfettiklerini Fransız Bilimler Akademisi'ne bildirdi.",
+   {
+    "hook": "Radyumun keşfi duyuruldu",
+    "tipo_buyuk": "RADYUM",
+    "tipo_alt": "CURIE",
+    "tipo_not": "Paris · 1898",
+    "tema": "normal"
+   }
+  ]
+ ],
+ "gonderiler": [
+  {
+   "kod": "g1-takvimsaat",
+   "tema": "normal",
+   "yil": "1925",
+   "hicri": null,
+   "hook": "Yeni takvim ve saat kabul edildi",
+   "short": "26 Aralık 1925'te TBMM, uluslararası takvim ve saati kabul eden kanunları çıkardı.",
+   "tipo_buyuk": "TAKVİM VE SAAT",
+   "tipo_alt": "697 · 698 SAYILI KANUNLAR",
+   "tipo_not": "26 Aralık 1925",
+   "kaynaklar": "Kaynaklar: TBMM (698 sayılı Takvimde Tarih Mebdeinin Tebdili Hakkında Kanun), Resmî Gazete (2 Ocak 1926; 697 sayılı Kanun), Ankara Üniversitesi Türk İnkılap Tarihi Enstitüsü, TRT Haber",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "Birden fazla takvim",
+     "Resmî işlerde Hicri ve Rumi takvimler kullanılıyordu. Alaturka saat sisteminde gün batımı saat 12 kabul ediliyor ve yeni gün bu anda başlıyordu."
+    ],
+    [
+     "O AN",
+     "26 Aralık 1925",
+     "TBMM iki kanun kabul etti: Biri devlet takviminde uluslararası takvimi esas aldı, diğeri günün gece yarısı başlayıp 24 saate bölünmesini öngördü."
+    ],
+    [
+     "SONRASI",
+     "1341'den 1926'ya",
+     "Kanuna göre 1341 yılının 31 Kânunuevvel'ini izleyen gün, 1926 yılının 1 Kânunusani'si oldu. Kanunlar 2 Ocak 1926'da Resmî Gazete'de yayımlandı."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "Hicri takvim de kaldı",
+     "Takvim kanunu, Hicri takvimin özel durumlarda eskisi gibi kullanılacağını ve Hicri ayların başlangıcını rasathanenin resmen belirleyeceğini de hükme bağladı."
+    ]
+   ],
+   "ig_metin": "26 Aralık 1925'te TBMM, uluslararası takvim ve saati kabul eden iki kanunu çıkardı.\n\nO güne kadar resmî işlerde Hicri ve Rumi takvimler kullanılıyordu. Alaturka saat sisteminde ise gün batımı saat 12 kabul ediliyor ve yeni gün bu anda başlıyordu. Kabul edilen kanunlardan biri devlet takviminde uluslararası takvimin esas alınmasını, diğeri günün gece yarısından başlayıp 24 saate bölünmesini öngördü.\n\nKanuna göre 1341 yılının 31 Kânunuevvel'ini izleyen gün, 1926 yılının 1 Kânunusani'si oldu. Hicri takvimin özel durumlarda eskisi gibi kullanılacağı ve Hicri ayların başlangıcını rasathanenin belirleyeceği de kanunda yer aldı.",
+   "fb_metin": "Tarihte bugün, 26 Aralık 1925.\n\n26 Aralık 1925'te TBMM, uluslararası takvim ve saati kabul eden iki kanunu çıkardı.\n\nO güne kadar resmî işlerde Hicri ve Rumi takvimler kullanılıyordu. Alaturka saat sisteminde ise gün batımı saat 12 kabul ediliyor ve yeni gün bu anda başlıyordu. Kabul edilen kanunlardan biri devlet takviminde uluslararası takvimin esas alınmasını, diğeri günün gece yarısından başlayıp 24 saate bölünmesini öngördü.\n\nKanuna göre 1341 yılının 31 Kânunuevvel'ini izleyen gün, 1926 yılının 1 Kânunusani'si oldu. Hicri takvimin özel durumlarda eskisi gibi kullanılacağı ve Hicri ayların başlangıcını rasathanenin belirleyeceği de kanunda yer aldı.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#türkiyetarihi",
+    "#takvim",
+    "#saat",
+    "#26aralık"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#Takvim",
+    "#TürkiyeTarihi"
+   ],
+   "soru": "Büyüklerinizden alaturka saati hiç duydunuz mu? Yorumlarda paylaşın."
+  }
+ ],
+ "diger": [
+  [
+   "1791",
+   null,
+   "Programlanabilir hesap makinesi fikrinin öncüsü İngiliz matematikçi Charles Babbage doğdu."
+  ],
+  [
+   "1776",
+   null,
+   "ABD Bağımsızlık Savaşı'nda George Washington komutasındaki birlikler Trenton'da zafer kazandı."
+  ]
+ ],
+ "diger_kaynaklar": "Britannica (On This Day)"
+}
