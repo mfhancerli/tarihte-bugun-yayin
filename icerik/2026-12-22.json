@@ -1,0 +1,104 @@
+{
+ "tarih": "2026-12-22",
+ "ay": "Aralık",
+ "gunno": "22",
+ "onaylandi": false,
+ "facebook": true,
+ "not": "Onay bekliyor (Aralık partisi, 10 Aralık 2026'da üretildi).",
+ "liste": [
+  [
+   "1989",
+   null,
+   "Berlin'deki Brandenburg Kapısı, Doğu ve Batı Berlin arasında yeniden geçişe açıldı.",
+   {
+    "hook": "Brandenburg Kapısı açıldı",
+    "tipo_buyuk": "BRANDENBURG KAPISI",
+    "tipo_alt": "YENİDEN AÇILDI",
+    "tipo_not": "Berlin · 1989",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1808",
+   null,
+   "Beethoven'ın 5. Senfonisi ilk kez Viyana'da seslendirildi.",
+   {
+    "hook": "Beethoven'ın 5. Senfonisi",
+    "tipo_buyuk": "BEETHOVEN",
+    "tipo_alt": "5. SENFONİ",
+    "tipo_not": "Viyana · 1808",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1894",
+   null,
+   "Fransız subay Alfred Dreyfus, vatana ihanetle suçlanarak mahkûm edildi; dava sonradan Fransa'yı ikiye böldü.",
+   {
+    "hook": "Dreyfus Davası",
+    "tipo_buyuk": "DREYFUS",
+    "tipo_alt": "MAHKÛMİYET",
+    "tipo_not": "Paris · 1894",
+    "tema": "normal"
+   }
+  ]
+ ],
+ "gonderiler": [
+  {
+   "kod": "g1-muradiii",
+   "tema": "normal",
+   "yil": "1574",
+   "hicri": "982",
+   "hook": "III. Murad tahta çıktı",
+   "short": "22 Aralık 1574'te II. Selim'in vefatı ve III. Murad'ın tahta çıkışı İstanbul'da resmen ilan edildi.",
+   "tipo_buyuk": "III. MURAD",
+   "tipo_alt": "CÜLUS",
+   "tipo_not": "8 Ramazan 982",
+   "kaynaklar": "Kaynaklar: TDV İslâm Ansiklopedisi (Murad III), Habertürk",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "Manisa'dan İstanbul'a",
+     "1546'da doğan Şehzade Murad, babası II. Selim'in vefat haberini aldığında Manisa'daydı ve hemen İstanbul'a doğru yola çıktı."
+    ],
+    [
+     "O AN",
+     "Gece yarısı saraya",
+     "Zorlu bir yolculuğun ardından Sarayburnu'na ulaştı, Sokullu Mehmed Paşa ile buluşarak gece yarısı saraya girdi."
+    ],
+    [
+     "SONRASI",
+     "22 Aralık 1574",
+     "Ertesi gün, 22 Aralık 1574'te (8 Ramazan 982) cülusu resmen ilan edildi ve biat töreni yapıldı."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "Eyüp'te kılıç kuşandı",
+     "III. Murad 5 Ocak 1575'te Eyüp Sultan Türbesi'nde kılıç kuşandı. 1595'teki vefatına kadar yaklaşık 20 yıl tahtta kaldı."
+    ]
+   ],
+   "ig_metin": "22 Aralık 1574'te (8 Ramazan 982) Sultan II. Selim'in vefatı ve III. Murad'ın tahta çıkışı İstanbul'da resmen ilan edildi.\n\n1546'da doğan Şehzade Murad, babasının vefat haberini aldığında Manisa'daydı. Zorlu bir yolculuğun ardından Sarayburnu'na ulaştı, Vezîriâzam Sokullu Mehmed Paşa ile buluşarak gece yarısı saraya girdi.\n\nErtesi gün cülusu ilan edildi ve biat töreni yapıldı. III. Murad 5 Ocak 1575'te Eyüp Sultan Türbesi'nde kılıç kuşandı. Osmanlı'nın on ikinci padişahı olan III. Murad, 1595'teki vefatına kadar yaklaşık 20 yıl tahtta kaldı.",
+   "fb_metin": "Tarihte bugün, 22 Aralık 1574.\n\n22 Aralık 1574'te (8 Ramazan 982) Sultan II. Selim'in vefatı ve III. Murad'ın tahta çıkışı İstanbul'da resmen ilan edildi.\n\n1546'da doğan Şehzade Murad, babasının vefat haberini aldığında Manisa'daydı. Zorlu bir yolculuğun ardından Sarayburnu'na ulaştı, Vezîriâzam Sokullu Mehmed Paşa ile buluşarak gece yarısı saraya girdi.\n\nErtesi gün cülusu ilan edildi ve biat töreni yapıldı. III. Murad 5 Ocak 1575'te Eyüp Sultan Türbesi'nde kılıç kuşandı. Osmanlı'nın on ikinci padişahı olan III. Murad, 1595'teki vefatına kadar yaklaşık 20 yıl tahtta kaldı.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#osmanlıtarihi",
+    "#3murad",
+    "#osmanlıpadişahları",
+    "#22aralık"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#OsmanlıTarihi",
+    "#IIIMurad"
+   ]
+  }
+ ],
+ "diger": [
+  [
+   "1938",
+   null,
+   "Otto Hahn ve Fritz Strassmann, uranyum çekirdeğinin bölünmesine ilişkin bulgularını yayımlanmak üzere gönderdi."
+  ]
+ ],
+ "diger_kaynaklar": "Britannica"
+}

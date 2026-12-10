@@ -1,0 +1,109 @@
+{
+ "tarih": "2026-12-19",
+ "ay": "Aralık",
+ "gunno": "19",
+ "onaylandi": false,
+ "facebook": true,
+ "not": "Onay bekliyor (Aralık partisi, 10 Aralık 2026'da üretildi).",
+ "liste": [
+  [
+   "1876",
+   "1293",
+   "Midhat Paşa, Kanun-ı Esasi'nin ilanından birkaç gün önce sadrazamlığa getirildi.",
+   {
+    "hook": "Midhat Paşa sadrazam oldu",
+    "tipo_buyuk": "MİDHAT PAŞA",
+    "tipo_alt": "SADARET",
+    "tipo_not": "İstanbul · 1876",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1843",
+   null,
+   "Charles Dickens'ın Bir Noel Şarkısı adlı kitabı Londra'da yayımlandı.",
+   {
+    "hook": "Bir Noel Şarkısı yayımlandı",
+    "tipo_buyuk": "DICKENS",
+    "tipo_alt": "BİR NOEL ŞARKISI",
+    "tipo_not": "Londra · 1843",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1972",
+   null,
+   "Ay'a giden son insanlı görev Apollo 17, Pasifik Okyanusu'na inerek Dünya'ya döndü.",
+   {
+    "hook": "Apollo 17 Dünya'ya döndü",
+    "tipo_buyuk": "APOLLO 17",
+    "tipo_alt": "DÖNÜŞ",
+    "tipo_not": "Pasifik · 1972",
+    "tema": "normal"
+   }
+  ]
+ ],
+ "gonderiler": [
+  {
+   "kod": "g1-tahliye",
+   "tema": "normal",
+   "yil": "1915",
+   "hicri": "1334",
+   "hook": "Arıburnu ve Anafartalar boşaltıldı",
+   "short": "19'u 20 Aralık 1915'e bağlayan gece İtilaf kuvvetleri Arıburnu ve Anafartalar bölgelerinden çekildi.",
+   "tipo_buyuk": "ÇANAKKALE",
+   "tipo_alt": "ARIBURNU · ANAFARTALAR",
+   "tipo_not": "19/20 Aralık 1915",
+   "kaynaklar": "Kaynaklar: Atatürk Ansiklopedisi (Çanakkale Cephesinde Mustafa Kemal Atatürk), Çanakkale Araştırmaları Türk Yıllığı (ÇOMÜ), YÖK Tez (Gelibolu Yarımadası'nın tahliyesi), Avustralya Gaziler Bakanlığı",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "Tahliye kararı",
+     "Ağustos 1915'teki Anafartalar çıkarmasından da sonuç alamayan İngilizler, Aralık 1915'in başında Arıburnu ve Anafartalar'ı tahliye etmeye karar verdi."
+    ],
+    [
+     "O AN",
+     "19/20 Aralık gecesi",
+     "İtilaf kuvvetleri 19'u 20 Aralık 1915'e bağlayan gece Arıburnu-Anafartalar bölgesini boşalttı. Kademeli çekilme Türk birliklerince zamanında fark edilmedi."
+    ],
+    [
+     "SONRASI",
+     "Seddülbahir de boşaltıldı",
+     "8'i 9 Ocak 1916'ya bağlayan gece Seddülbahir de boşaltıldı. Yaklaşık sekiz buçuk ay süren kara muharebeleri sona erdi."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "Mustafa Kemal cepheden ayrılmıştı",
+     "Çanakkale'de yaklaşık dokuz buçuk ay bulunan Mustafa Kemal, tahliyeden önce, 10 Aralık 1915'te cepheden ayrılmıştı."
+    ]
+   ],
+   "ig_metin": "19'u 20 Aralık 1915'e bağlayan gece İtilaf kuvvetleri, Çanakkale Cephesi'ndeki Arıburnu ve Anafartalar bölgelerini boşalttı.\n\nAğustos 1915'teki Anafartalar çıkarmasından da sonuç alamayan İngilizler, Aralık başında bu iki bölgeyi tahliye etmeye karar vermişti. Kademeli olarak yürütülen çekilme, Türk birliklerince zamanında fark edilmedi.\n\n8'i 9 Ocak 1916'ya bağlayan gece Seddülbahir de boşaltıldı ve yaklaşık sekiz buçuk ay süren Çanakkale kara muharebeleri sona erdi. Anafartalar'daki başarısıyla öne çıkan Mustafa Kemal ise tahliyeden önce, 10 Aralık 1915'te cepheden ayrılmıştı.",
+   "fb_metin": "Tarihte bugün, 19 Aralık 1915.\n\n19'u 20 Aralık 1915'e bağlayan gece İtilaf kuvvetleri, Çanakkale Cephesi'ndeki Arıburnu ve Anafartalar bölgelerini boşalttı.\n\nAğustos 1915'teki Anafartalar çıkarmasından da sonuç alamayan İngilizler, Aralık başında bu iki bölgeyi tahliye etmeye karar vermişti. Kademeli olarak yürütülen çekilme, Türk birliklerince zamanında fark edilmedi.\n\n8'i 9 Ocak 1916'ya bağlayan gece Seddülbahir de boşaltıldı ve yaklaşık sekiz buçuk ay süren Çanakkale kara muharebeleri sona erdi. Anafartalar'daki başarısıyla öne çıkan Mustafa Kemal ise tahliyeden önce, 10 Aralık 1915'te cepheden ayrılmıştı.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#osmanlıtarihi",
+    "#çanakkale",
+    "#anafartalar",
+    "#arıburnu"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#Çanakkale",
+    "#Anafartalar"
+   ]
+  }
+ ],
+ "diger": [
+  [
+   "1984",
+   null,
+   "Birleşik Krallık ile Çin, Hong Kong'un 1997'de Çin'e devrini öngören ortak bildiriyi imzaladı."
+  ],
+  [
+   "1946",
+   null,
+   "Hanoi'de Fransız kuvvetleriyle Viet Minh arasında çatışmalar başladı; Birinci Çinhindi Savaşı patlak verdi."
+  ]
+ ],
+ "diger_kaynaklar": "Britannica (On This Day)"
+}

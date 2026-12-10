@@ -1,0 +1,110 @@
+{
+ "tarih": "2026-12-23",
+ "ay": "Aralık",
+ "gunno": "23",
+ "onaylandi": false,
+ "facebook": true,
+ "not": "Onay bekliyor (Aralık partisi, 10 Aralık 2026'da üretildi).",
+ "liste": [
+  [
+   "1947",
+   null,
+   "Bell Laboratuvarları'nda geliştirilen transistör, ilk kez şirket yöneticilerine çalışır hâlde gösterildi.",
+   {
+    "hook": "Transistör ilk kez gösterildi",
+    "tipo_buyuk": "TRANSİSTÖR",
+    "tipo_alt": "BELL LAB.",
+    "tipo_not": "ABD · 1947",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1954",
+   null,
+   "Boston'da Dr. Joseph Murray'nin ekibi, tek yumurta ikizleri arasında ilk başarılı böbrek naklini gerçekleştirdi.",
+   {
+    "hook": "İlk başarılı böbrek nakli",
+    "tipo_buyuk": "BÖBREK NAKLİ",
+    "tipo_alt": "İLK BAŞARI",
+    "tipo_not": "Boston · 1954",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1913",
+   null,
+   "ABD'de Merkez Bankası sistemini kuran Federal Rezerv Yasası imzalandı.",
+   {
+    "hook": "Federal Rezerv Yasası imzalandı",
+    "tipo_buyuk": "FEDERAL REZERV",
+    "tipo_alt": "KURULUŞ YASASI",
+    "tipo_not": "Washington · 1913",
+    "tema": "normal"
+   }
+  ]
+ ],
+ "gonderiler": [
+  {
+   "kod": "g1-kanunuesasi",
+   "tema": "normal",
+   "yil": "1876",
+   "hicri": "1293",
+   "hook": "Kanun-ı Esasi 150 yaşında",
+   "short": "23 Aralık 1876'da Osmanlı'nın ilk anayasası Kanun-ı Esasi ilan edildi ve I. Meşrutiyet başladı.",
+   "tipo_buyuk": "KANUN-I ESASİ",
+   "tipo_alt": "İLK ANAYASA",
+   "tipo_not": "7 Zilhicce 1293",
+   "kaynaklar": "Kaynaklar: TDV İslâm Ansiklopedisi (Kānûn-ı Esâsî; Meşrutiyet; Meclis-i Mebusan), TBMM (1876 Kanun-ı Esasi), Belleten, Ankara Üniversitesi",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "Midhat Paşa sadrazam",
+     "Anayasa hazırlıkları, 19 Aralık 1876'da sadrazamlığa getirilen Midhat Paşa döneminde tamamlandı."
+    ],
+    [
+     "O AN",
+     "23 Aralık 1876",
+     "Kanun-ı Esasi Bâbıâli'deki törenle ilan edildi. İstanbul'da toplanan Tersane Konferansı'nın delegelerine de top atışlarıyla duyuruldu."
+    ],
+    [
+     "SONRASI",
+     "Meclis-i Umumi",
+     "Anayasanın öngördüğü Meclis-i Umumi 19 Mart 1877'de açıldı. Meclis 13 Şubat 1878'de tatil edildi ve ancak 1908'de yeniden toplandı."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "İlk anayasamız",
+     "TBMM, Kanun-ı Esasi'yi \"ilk anayasamız\" olarak anıyor. Onunla siyasi hayatta ilk kez anayasa ile kurulan parlamentolu bir dönem başladı."
+    ]
+   ],
+   "ig_metin": "23 Aralık 1876'da (7 Zilhicce 1293) Osmanlı Devleti'nin ilk anayasası Kanun-ı Esasi ilan edildi ve I. Meşrutiyet dönemi başladı. Bugün ilanının 150. yıl dönümü.\n\nAnayasa hazırlıkları, 19 Aralık 1876'da sadrazamlığa getirilen Midhat Paşa döneminde tamamlandı. Kanun-ı Esasi, Bâbıâli'de düzenlenen törenle ilan edildi; aynı günlerde İstanbul'da toplanan Tersane Konferansı'nın delegelerine de top atışlarıyla duyuruldu.\n\nAnayasanın öngördüğü Meclis-i Umumi 19 Mart 1877'de açıldı. Meclis, 93 Harbi'nin ağır sonuçları sürerken 13 Şubat 1878'de tatil edildi ve ancak 1908'de yeniden toplanabildi.",
+   "fb_metin": "Tarihte bugün, 23 Aralık 1876.\n\n23 Aralık 1876'da (7 Zilhicce 1293) Osmanlı Devleti'nin ilk anayasası Kanun-ı Esasi ilan edildi ve I. Meşrutiyet dönemi başladı. Bugün ilanının 150. yıl dönümü.\n\nAnayasa hazırlıkları, 19 Aralık 1876'da sadrazamlığa getirilen Midhat Paşa döneminde tamamlandı. Kanun-ı Esasi, Bâbıâli'de düzenlenen törenle ilan edildi; aynı günlerde İstanbul'da toplanan Tersane Konferansı'nın delegelerine de top atışlarıyla duyuruldu.\n\nAnayasanın öngördüğü Meclis-i Umumi 19 Mart 1877'de açıldı. Meclis, 93 Harbi'nin ağır sonuçları sürerken 13 Şubat 1878'de tatil edildi ve ancak 1908'de yeniden toplanabildi.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#osmanlıtarihi",
+    "#kanunıesasi",
+    "#meşrutiyet",
+    "#23aralık"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#KanunıEsasi",
+    "#Meşrutiyet"
+   ],
+   "soru": "Kanun-ı Esasi'nin ilanını okulda nasıl öğrenmiştiniz? Yorumlarda paylaşın."
+  }
+ ],
+ "diger": [
+  [
+   "1990",
+   null,
+   "Slovenya'da yapılan referandumda halk bağımsızlık yönünde oy kullandı."
+  ],
+  [
+   "1986",
+   null,
+   "Voyager uçağı, yakıt ikmali yapmadan ve durmadan dünyayı dolaşan ilk uçak olarak uçuşunu tamamladı."
+  ]
+ ],
+ "diger_kaynaklar": "Britannica (On This Day)"
+}

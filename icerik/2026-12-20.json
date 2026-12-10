@@ -1,0 +1,110 @@
+{
+ "tarih": "2026-12-20",
+ "ay": "Aralık",
+ "gunno": "20",
+ "onaylandi": false,
+ "facebook": true,
+ "not": "Onay bekliyor (Aralık partisi, 10 Aralık 2026'da üretildi).",
+ "liste": [
+  [
+   "1942",
+   null,
+   "Tokat'ın Erbaa ve Niksar ilçelerinde 7 büyüklüğünde bir deprem meydana geldi; çok sayıda kişi hayatını kaybetti.",
+   {
+    "hook": "Erbaa-Niksar depremi",
+    "tipo_buyuk": "ERBAA-NİKSAR",
+    "tipo_alt": "DEPREM",
+    "tipo_not": "Tokat · 1942",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1951",
+   null,
+   "ABD'de deneysel reaktör EBR-I, nükleer enerjiden elektrik üreterek ilk kez ampulleri yaktı.",
+   {
+    "hook": "Nükleer enerjiden ilk elektrik",
+    "tipo_buyuk": "EBR-I",
+    "tipo_alt": "İLK NÜKLEER ELEKTRİK",
+    "tipo_not": "Idaho · 1951",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1803",
+   null,
+   "Fransa, Louisiana bölgesini Yeni Orleans'ta düzenlenen törenle resmen ABD'ye devretti.",
+   {
+    "hook": "Louisiana ABD'ye devredildi",
+    "tipo_buyuk": "LOUISIANA",
+    "tipo_alt": "DEVİR",
+    "tipo_not": "Yeni Orleans · 1803",
+    "tema": "normal"
+   }
+  ]
+ ],
+ "gonderiler": [
+  {
+   "kod": "g1-kirklareli",
+   "tema": "normal",
+   "yil": "1924",
+   "hicri": null,
+   "hook": "Kırkkilise'nin adı Kırklareli oldu",
+   "short": "20 Aralık 1924'te TBMM, Kırkkilise adının Kırklareli olarak değiştirilmesini kabul etti.",
+   "tipo_buyuk": "KIRKLARELİ",
+   "tipo_alt": "AD DEĞİŞİKLİĞİ",
+   "tipo_not": "20 Aralık 1924",
+   "kaynaklar": "Kaynaklar: TÜBA (Millî Mücadele'nin Yerel Tarihi), DergiPark (Kırklareli üzerine makaleler), Marmara Üniversitesi (Atatürk'ün Trakya gezileri)",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "Saranta Ekklisies",
+     "Kırkkilise adının, şehrin Bizans dönemindeki Saranta Ekklisies (Kırk Kilise) adının Türkçe karşılığı olduğu kabul ediliyor."
+    ],
+    [
+     "O AN",
+     "20 Aralık 1924",
+     "Kırkkilise mebusu Dr. Fuat (Umay) Bey'in teklifi ilk görüşmede kabul edilmedi; TBMM'nin 20 Aralık 1924'teki oturumunda kabul edildi."
+    ],
+    [
+     "SONRASI",
+     "Vilayet oldu",
+     "Kırklareli aynı tarihte vilayet oldu. Şehir 10 Kasım 1922'de Türk yönetimine geçmişti."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "Atatürk'ün tek ziyareti",
+     "Atatürk Kırklareli'ni ilk ve tek kez, ad değişikliğinden tam altı yıl sonra, 20 Aralık 1930'da ziyaret etti."
+    ]
+   ],
+   "ig_metin": "20 Aralık 1924'te TBMM, Kırkkilise adının Kırklareli olarak değiştirilmesini kabul etti.\n\nKırkkilise adının, şehrin Bizans dönemindeki Saranta Ekklisies (Kırk Kilise) adının Türkçe karşılığı olduğu kabul ediliyor. Ad değişikliği teklifini Kırkkilise mebusu Dr. Fuat (Umay) Bey Meclis'e sunmuştu; teklif ilk görüşmede kabul edilmedi, 20 Aralık 1924'teki ikinci görüşmede kabul edildi. Kırklareli aynı tarihte vilayet oldu.\n\nKırklareli, 10 Kasım 1922'de Türk yönetimine geçmişti. Atatürk şehri ilk ve tek kez, ad değişikliğinden tam altı yıl sonra, 20 Aralık 1930'da ziyaret etti.",
+   "fb_metin": "Tarihte bugün, 20 Aralık 1924.\n\n20 Aralık 1924'te TBMM, Kırkkilise adının Kırklareli olarak değiştirilmesini kabul etti.\n\nKırkkilise adının, şehrin Bizans dönemindeki Saranta Ekklisies (Kırk Kilise) adının Türkçe karşılığı olduğu kabul ediliyor. Ad değişikliği teklifini Kırkkilise mebusu Dr. Fuat (Umay) Bey Meclis'e sunmuştu; teklif ilk görüşmede kabul edilmedi, 20 Aralık 1924'teki ikinci görüşmede kabul edildi. Kırklareli aynı tarihte vilayet oldu.\n\nKırklareli, 10 Kasım 1922'de Türk yönetimine geçmişti. Atatürk şehri ilk ve tek kez, ad değişikliğinden tam altı yıl sonra, 20 Aralık 1930'da ziyaret etti.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#türkiyetarihi",
+    "#kırklareli",
+    "#trakya",
+    "#20aralık"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#Kırklareli",
+    "#Trakya"
+   ],
+   "soru": "Kırklareli'ni hiç ziyaret ettiniz mi? Yorumlarda paylaşın."
+  }
+ ],
+ "diger": [
+  [
+   "1999",
+   null,
+   "Portekiz, Makao'yu Çin'e devretti."
+  ],
+  [
+   "1989",
+   null,
+   "ABD, Panama'ya askerî müdahalede bulundu."
+  ]
+ ],
+ "diger_kaynaklar": "Britannica (On This Day)"
+}
