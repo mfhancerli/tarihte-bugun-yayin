@@ -1,0 +1,110 @@
+{
+ "tarih": "2027-01-01",
+ "ay": "Aralık",
+ "gunno": "1",
+ "onaylandi": true,
+ "facebook": true,
+ "not": "Onaylandı (hesap sahibi, 1 Ocak 2027 ~17:40): tümü; elle yayın.",
+ "liste": [
+  [
+   "1956",
+   null,
+   "Sudan, İngiliz-Mısır ortak yönetiminin sona ermesiyle bağımsız bir devlet oldu.",
+   {
+    "hook": "Sudan bağımsız oldu",
+    "tipo_buyuk": "SUDAN",
+    "tipo_alt": "BAĞIMSIZLIK",
+    "tipo_not": "Hartum · 1956",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1983",
+   null,
+   "ARPANET ağı TCP/IP protokolüne geçti; bu geçiş bugünkü internetin temellerinden biri sayılıyor.",
+   {
+    "hook": "İnternetin altyapısı değişti",
+    "tipo_buyuk": "TCP/IP",
+    "tipo_alt": "İNTERNET",
+    "tipo_not": "ABD · 1983",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1995",
+   null,
+   "Uluslararası ticaret kurallarını düzenleyen Dünya Ticaret Örgütü resmen faaliyete başladı.",
+   {
+    "hook": "Dünya Ticaret Örgütü kuruldu",
+    "tipo_buyuk": "DTÖ",
+    "tipo_alt": "KURULUŞ",
+    "tipo_not": "Cenevre · 1995",
+    "tema": "normal"
+   }
+  ]
+ ],
+ "gonderiler": [
+  {
+   "kod": "g1-ytl",
+   "tema": "normal",
+   "yil": "2005",
+   "hicri": null,
+   "hook": "Paradan altı sıfır atıldı",
+   "short": "1 Ocak 2005'te Türk lirasından altı sıfır atıldı ve Yeni Türk Lirası tedavüle girdi.",
+   "tipo_buyuk": "YENİ TÜRK LİRASI",
+   "tipo_alt": "1.000.000 TL = 1 YTL",
+   "tipo_not": "1 Ocak 2005",
+   "kaynaklar": "Kaynaklar: Türkiye Cumhuriyet Merkez Bankası (YTL geçiş belgeleri), Resmî Gazete (31 Ocak 2004, 5083 sayılı Kanun), Sayıştay Dergisi, Milliyet",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "5083 sayılı Kanun",
+     "TBMM, yeni para birimine geçişi öngören 5083 sayılı Kanun'u 28 Ocak 2004'te kabul etti. Kanun 31 Ocak 2004'te Resmî Gazete'de yayımlandı."
+    ],
+    [
+     "O AN",
+     "1 Ocak 2005",
+     "Kanuna göre 1 milyon Türk lirası 1 Yeni Türk lirasına eşitlendi; alt birim Yeni Kuruş oldu. Merkez Bankası bu geçişi Cumhuriyet tarihinde bir ilk olarak tanımladı."
+    ],
+    [
+     "SONRASI",
+     "Yeni banknotlar",
+     "1, 5, 10, 20, 50 ve 100 YTL'lik banknotlar dolaşıma verildi. Eski paralar 2005 yılı sonuna kadar yenileriyle birlikte kullanıldı."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "\"Yeni\" ibaresi kalktı",
+     "1 Ocak 2009'da paradaki \"Yeni\" ibaresi kaldırıldı ve yeniden Türk lirasına dönüldü. YTL banknotlar 1 Ocak 2010'da tedavülden kaldırıldı."
+    ]
+   ],
+   "ig_metin": "1 Ocak 2005'te Türk lirasından altı sıfır atıldı ve Yeni Türk Lirası (YTL) tedavüle girdi.\n\nYeni para birimine geçişin hukuki dayanağı, TBMM'nin 28 Ocak 2004'te kabul ettiği ve 31 Ocak 2004'te Resmî Gazete'de yayımlanan 5083 sayılı Kanun'du. Kanuna göre 1 milyon Türk lirası 1 Yeni Türk lirasına eşitlendi; alt birim ise Yeni Kuruş oldu. Merkez Bankası bu geçişi Cumhuriyet tarihinde bir ilk olarak tanımladı.\n\n1 Ocak 2005'ten itibaren 1, 5, 10, 20, 50 ve 100 YTL'lik yeni banknotlar dolaşıma verildi; eski paralar 2005 yılı sonuna kadar yenileriyle birlikte kullanıldı. 1 Ocak 2009'da paradaki \"Yeni\" ibaresi kaldırılarak yeniden Türk lirasına dönüldü.",
+   "fb_metin": "Tarihte bugün, 1 Ocak 2005.\n\n1 Ocak 2005'te Türk lirasından altı sıfır atıldı ve Yeni Türk Lirası (YTL) tedavüle girdi.\n\nYeni para birimine geçişin hukuki dayanağı, TBMM'nin 28 Ocak 2004'te kabul ettiği ve 31 Ocak 2004'te Resmî Gazete'de yayımlanan 5083 sayılı Kanun'du. Kanuna göre 1 milyon Türk lirası 1 Yeni Türk lirasına eşitlendi; alt birim ise Yeni Kuruş oldu. Merkez Bankası bu geçişi Cumhuriyet tarihinde bir ilk olarak tanımladı.\n\n1 Ocak 2005'ten itibaren 1, 5, 10, 20, 50 ve 100 YTL'lik yeni banknotlar dolaşıma verildi; eski paralar 2005 yılı sonuna kadar yenileriyle birlikte kullanıldı. 1 Ocak 2009'da paradaki \"Yeni\" ibaresi kaldırılarak yeniden Türk lirasına dönüldü.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#türkiyetarihi",
+    "#ekonomi",
+    "#türklirası",
+    "#1ocak"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#TürkLirası",
+    "#Ekonomi"
+   ],
+   "soru": "Milyonlu paraları hatırlıyor musunuz? Yorumlarda paylaşın."
+  }
+ ],
+ "diger": [
+  [
+   "1801",
+   null,
+   "İtalyan gökbilimci Giuseppe Piazzi, cüce gezegen Ceres'i keşfetti."
+  ],
+  [
+   "1863",
+   null,
+   "ABD Başkanı Abraham Lincoln'ün, isyancı Konfedere eyaletlerdeki köleleri özgür ilan eden Özgürlük Bildirisi yürürlüğe girdi."
+  ]
+ ],
+ "diger_kaynaklar": "Britannica (On This Day), History.com"
+}
