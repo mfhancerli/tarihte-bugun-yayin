@@ -1,0 +1,158 @@
+{
+ "tarih": "2027-01-02",
+ "ay": "Ocak",
+ "gunno": "2",
+ "onaylandi": true,
+ "facebook": true,
+ "not": "Onaylandı (hesap sahibi, 1 Ocak 2027 20:42): tümü; Gırnata HASSAS tek tek onaylandı, İslami bakışla yeniden yazılmış hâli, tema normal.",
+ "liste": [
+  [
+   "1852",
+   "1268",
+   "Tanzimat sonrası Türk edebiyatının önde gelen şair ve tiyatro yazarlarından Abdülhak Hâmid Tarhan, İstanbul Bebek'te doğdu.",
+   {
+    "hook": "Abdülhak Hâmid doğdu",
+    "tipo_buyuk": "ABDÜLHAK HÂMİD",
+    "tipo_alt": "ŞAİR",
+    "tipo_not": "İstanbul · 1852",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1959",
+   null,
+   "Sovyetler Birliği, Ay'a ulaşmak için gönderilen ve Ay'ın yakınından geçen Luna 1'i fırlattı.",
+   {
+    "hook": "Luna 1 fırlatıldı",
+    "tipo_buyuk": "LUNA 1",
+    "tipo_alt": "UZAY",
+    "tipo_not": "1959",
+    "tema": "normal"
+   }
+  ],
+  [
+   "1905",
+   null,
+   "Rus-Japon Savaşı'nda Port Arthur'daki Rus garnizonu Japon kuvvetlerine teslim oldu.",
+   {
+    "hook": "Port Arthur teslim oldu",
+    "tipo_buyuk": "PORT ARTHUR",
+    "tipo_alt": "TESLİM",
+    "tipo_not": "1905",
+    "tema": "normal"
+   }
+  ]
+ ],
+ "gonderiler": [
+  {
+   "kod": "g1-soyadi",
+   "tema": "normal",
+   "yil": "1935",
+   "hicri": null,
+   "hook": "Soyadı Kanunu yürürlüğe girdi",
+   "short": "2 Ocak 1935'te her Türk vatandaşına soyadı taşıma zorunluluğu getiren Soyadı Kanunu yürürlüğe girdi.",
+   "tipo_buyuk": "SOYADI KANUNU",
+   "tipo_alt": "2525 SAYILI KANUN",
+   "tipo_not": "2 Ocak 1935",
+   "kaynaklar": "Kaynaklar: Atatürk Ansiklopedisi (Soyadı Kanunu), Resmî Gazete (2 Temmuz 1934, 2525 sayılı Kanun), Mevzuat Bilgi Sistemi, DergiPark",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "Ortak soyadı yoktu",
+     "Kişiler resmî kayıtlarda öz ad, baba adı, lakap ya da \"-oğlu\", \"-zade\" gibi eklerle anılıyordu; herkes için geçerli, kalıtsal bir soyadı sistemi bulunmuyordu."
+    ],
+    [
+     "O AN",
+     "2 Ocak 1935",
+     "TBMM'nin 21 Haziran 1934'te kabul ettiği ve 2 Temmuz 1934'te Resmî Gazete'de yayımlanan 15 maddelik Soyadı Kanunu, 2 Ocak 1935'te yürürlüğe girdi."
+    ],
+    [
+     "SONRASI",
+     "Her Türk'e soyadı",
+     "Kanunun ilk maddesi \"Her Türk öz adından başka soy adını da taşımağa mecburdur\" diyordu. Söyleyişte ve imzada öz ad önde, soyadı sonda kullanılacaktı."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "Yasak soyadları",
+     "Rütbe ve memuriyet, aşiret, yabancı ırk ve millet isimleriyle genel ahlaka uymayan ya da gülünç soyadlarının kullanılması kanunla yasaklandı."
+    ]
+   ],
+   "ig_metin": "2 Ocak 1935'te, her Türk vatandaşına soyadı taşıma zorunluluğu getiren Soyadı Kanunu yürürlüğe girdi.\n\nO güne kadar herkes için geçerli, kalıtsal bir soyadı sistemi yoktu; kişiler resmî kayıtlarda öz ad, baba adı, lakap ya da \"-oğlu\", \"-zade\" gibi eklerle anılıyordu. TBMM, 15 maddelik 2525 sayılı Soyadı Kanunu'nu 21 Haziran 1934'te kabul etti. Kanun 2 Temmuz 1934'te Resmî Gazete'de yayımlandı ve 2 Ocak 1935'te yürürlüğe girdi.\n\nKanunun ilk maddesi \"Her Türk öz adından başka soy adını da taşımağa mecburdur\" diyordu. Rütbe ve memuriyet, aşiret, yabancı ırk ve millet isimleriyle genel ahlaka uymayan ya da gülünç soyadları kullanılamayacaktı.",
+   "fb_metin": "Tarihte bugün, 2 Ocak 1935.\n\n2 Ocak 1935'te, her Türk vatandaşına soyadı taşıma zorunluluğu getiren Soyadı Kanunu yürürlüğe girdi.\n\nO güne kadar herkes için geçerli, kalıtsal bir soyadı sistemi yoktu; kişiler resmî kayıtlarda öz ad, baba adı, lakap ya da \"-oğlu\", \"-zade\" gibi eklerle anılıyordu. TBMM, 15 maddelik 2525 sayılı Soyadı Kanunu'nu 21 Haziran 1934'te kabul etti. Kanun 2 Temmuz 1934'te Resmî Gazete'de yayımlandı ve 2 Ocak 1935'te yürürlüğe girdi.\n\nKanunun ilk maddesi \"Her Türk öz adından başka soy adını da taşımağa mecburdur\" diyordu. Rütbe ve memuriyet, aşiret, yabancı ırk ve millet isimleriyle genel ahlaka uymayan ya da gülünç soyadları kullanılamayacaktı.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#türkiyetarihi",
+    "#soyadıkanunu",
+    "#cumhuriyet",
+    "#2ocak"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#SoyadıKanunu",
+    "#TürkiyeTarihi"
+   ],
+   "soru": "Ailenizin soyadının hikâyesini biliyor musunuz? Yorumlarda paylaşın."
+  },
+  {
+   "kod": "g2-girnata",
+   "tema": "normal",
+   "yil": "1492",
+   "hicri": "897",
+   "hook": "Gırnata teslim oldu",
+   "short": "2 Ocak 1492'de Endülüs'teki son Müslüman devlet Gırnata teslim oldu; sekiz asra yaklaşan bir medeniyet sona erdi.",
+   "tipo_buyuk": "GIRNATA",
+   "tipo_alt": "ENDÜLÜS'ÜN SONU",
+   "tipo_not": "2 Ocak 1492",
+   "kaynaklar": "Kaynaklar: TDV İslâm Ansiklopedisi (Gırnata; Nasrîler; Ebû Abdullah Muhammed b. Ali; Kemal Reis), Belleten (Endülüs'ten II. Bayezid'a Yazılan Anonim Bir Şiir), History.com",
+   "slaytlar": [
+    [
+     "ARKA PLAN",
+     "İçeriden dağılma",
+     "TDV'ye göre birleşen Kastilya ve Aragon, Nasrî sarayındaki taht kavgalarını fırsat bilerek 1482'de Gırnata topraklarına yöneldi. Direniş, bölünmüş bir iç cepheyle sürdü."
+    ],
+    [
+     "O AN",
+     "2 Ocak 1492",
+     "Son hükümdar Ebû Abdullah, şehrin ve Elhamra Sarayı'nın anahtarlarını Isabella ile Ferdinand'a teslim etti. Endülüs'te sekiz asra yaklaşan Müslüman yönetimi sona erdi."
+    ],
+    [
+     "SONRASI",
+     "Güvenceler bozuldu",
+     "Teslim antlaşmasındaki din ve mülk güvenceleri uzun sürmedi. 1502'de Kastilya tacı, Müslümanlara ya Hristiyanlığa geçmelerini ya da ülkeyi terk etmelerini emretti."
+    ],
+    [
+     "AZ BİLİNEN DETAY",
+     "İstanbul'a yardım çağrısı",
+     "Ebû Abdullah 1486'da II. Bayezid'e elçi göndererek yardım istedi. Osmanlı, Kemal Reis komutasındaki gemileri İspanya kıyılarına gönderdi ama uzak coğrafyada sonucu değiştiremedi."
+    ]
+   ],
+   "ig_metin": "2 Ocak 1492'de (Hicri 897) Endülüs'teki son Müslüman devlet Gırnata, Kastilya ve Aragon'un ortak güçlerine teslim oldu. Sekiz asra yaklaşan bir medeniyet yolculuğu, Elhamra'nın kapılarında sona erdi.\n\nTarihçiler bu sonu tek bir kuşatmayla değil, uzun bir dağılmayla açıklar. TDV İslâm Ansiklopedisi'ne göre birleşen Kastilya ve Aragon, Nasrî sarayındaki taht kavgalarını fırsat bilerek 1482'de Gırnata topraklarına yöneldi. Son hükümdar Ebû Abdullah, 1486'da II. Bayezid'e elçi göndererek sekiz asırlık İslâm medeniyetinin yıkılmak üzere olduğunu bildirmiş ve yardım istemişti. Osmanlı, Kemal Reis komutasındaki gemileri İspanya kıyılarına gönderdi; ancak uzak bir coğrafyada kaderi değiştiremedi.\n\nTeslimden sonra din ve mülk güvenceleri uzun sürmedi; 1502'de Kastilya tacı Müslümanlara din değiştirme ya da sürgün dayattı. Gırnata, bir şehrin kaybı kadar, içeriden zayıflayan bir ümmetin dışarıdan gelen baskıya direnemeyişinin de hatırası olarak anılıyor.",
+   "fb_metin": "Tarihte bugün, 2 Ocak 1492.\n\n2 Ocak 1492'de (Hicri 897) Endülüs'teki son Müslüman devlet Gırnata, Kastilya ve Aragon'un ortak güçlerine teslim oldu. Sekiz asra yaklaşan bir medeniyet yolculuğu, Elhamra'nın kapılarında sona erdi.\n\nTarihçiler bu sonu tek bir kuşatmayla değil, uzun bir dağılmayla açıklar. TDV İslâm Ansiklopedisi'ne göre birleşen Kastilya ve Aragon, Nasrî sarayındaki taht kavgalarını fırsat bilerek 1482'de Gırnata topraklarına yöneldi. Son hükümdar Ebû Abdullah, 1486'da II. Bayezid'e elçi göndererek sekiz asırlık İslâm medeniyetinin yıkılmak üzere olduğunu bildirmiş ve yardım istemişti. Osmanlı, Kemal Reis komutasındaki gemileri İspanya kıyılarına gönderdi; ancak uzak bir coğrafyada kaderi değiştiremedi.\n\nTeslimden sonra din ve mülk güvenceleri uzun sürmedi; 1502'de Kastilya tacı Müslümanlara din değiştirme ya da sürgün dayattı. Gırnata, bir şehrin kaybı kadar, içeriden zayıflayan bir ümmetin dışarıdan gelen baskıya direnemeyişinin de hatırası olarak anılıyor.",
+   "ig_etiketler": [
+    "#tarihtebugün",
+    "#islamtarihi",
+    "#endülüs",
+    "#gırnata",
+    "#2ocak"
+   ],
+   "fb_etiketler": [
+    "#tarihtebugün",
+    "#Endülüs",
+    "#İslamTarihi"
+   ]
+  }
+ ],
+ "diger": [
+  [
+   "1920",
+   null,
+   "Bilim kurgu yazarı Isaac Asimov, bugünkü Rusya topraklarında doğdu; kesin doğum tarihi bilinmediği için 2 Ocak'ı doğum günü olarak kabul etmişti."
+  ],
+  [
+   "2004",
+   null,
+   "NASA'nın Stardust aracı, Wild 2 kuyrukluyıldızının yakınından geçerek örnek topladı."
+  ]
+ ],
+ "diger_kaynaklar": "Britannica (On This Day), NASA"
+}
